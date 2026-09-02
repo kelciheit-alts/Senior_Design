@@ -6,18 +6,19 @@
 % m=4, n=3
 close all; clear all; clc;
 %% clean inputs
-[y1,Fs] = audioread('Training_Data/DSP_Test/KC1.wav');
-[y2,Fs] = audioread('Training_Data/DSP_Test/KK4.wav');
-[y3,Fs] = audioread('Training_Data/DSP_Test/AT3.wav');
+%[y1,Fs] = audioread('Training_Data/DSP_Test/KC1.wav');
+%[y2,~] = audioread('Training_Data/DSP_Test/KK4.wav');
+%[y3,~] = audioread('Training_Data/DSP_Test/AT3.wav');
 
 %% physical mixing inputs
-%[y1,Fs] = audioread('Training_Data/Mixed_Inputs/C0_0.wav');
-%[y2,Fs] = audioread('Training_Data/Mixed_Inputs/C0_1.wav');
-%[y3,Fs] = audioread('Training_Data/Mixed_Inputs/C0_2.wav');
-%[y4,Fs] = audioread('Training_Data/Mixed_Inputs/C0_3.wav');
+%[y1,Fs] = audioread('Training_Data/Mixed_Inputs/names0.wav');
+%[y2,~] = audioread('Training_Data/Mixed_Inputs/names1.wav');
+%[y3,~] = audioread('Training_Data/Mixed_Inputs/names2.wav');
+%[y4,~] = audioread('Training_Data/Mixed_Inputs/names3.wav');
 
 clean = 1; % determines if it artificially mixes or not
 
+%% Function
 s1 = (y1(:,1))';
 s2 = (y2(:,1))';
 s3 = (y3(:,1))';
@@ -232,6 +233,10 @@ sound(sh2/max(abs(sh2)),fs)
 pause(3)
 sound(sh3/max(abs(sh3)),fs)
 
-save sh1.mat;
-save sh2.mat;
-save sh3.mat;
+names0 = sh1;
+names1 = sh2;
+names2 = sh3;
+
+save Training_Data/BSS_Outputs/names0.mat;
+save Training_Data/BSS_Outputs/names1.mat;
+save Training_Data/BSS_Outputs/names2.mat;

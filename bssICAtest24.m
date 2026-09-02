@@ -4,15 +4,15 @@
 % Methematics and comuter simulations 80 (2010) 2374-2385
 %
 close all; clear all; clc;
-[y1,Fs] = audioread('C0_0.wav');
-[y2,Fs] = audioread('C0_1.wav');
-[y3,Fs] = audioread('C0_2.wav');
-[y4,Fs] = audioread('C0_3.wav');
+[y1,Fs] = audioread('Training_Data/Clean_Inputs/KCnames.wav');
+[y2,Fs] = audioread('Training_Data/Clean_Inputs/KKnames.wav');
+%[y3,Fs] = audioread('Training_Data/Clean_Inputs/KC_2.wav');
+%[y4,Fs] = audioread('Training_Data/Clean_Inputs/KC_3.wav');
 
 s1 = (y1(:,1))';
 s2 = (y2(:,1))';
-s3 = (y3(:,1))';
-s4 = (y4(:,1))';
+%s3 = (y3(:,1))';
+%s4 = (y4(:,1))';
 
 s2=[s2 s2 s2];
 NT=min(length(s1),length(s2));
@@ -107,14 +107,22 @@ subplot(4,1,1);plot(f(1:NN/2),S1(1:NN/2));ylabel('S1(f)');
 subplot(4,1,2),;plot(f(1:NN/2),S2(1:NN/2));ylabel('S2(f)');
 subplot(4,1,3);plot(f(1:NN/2),Sh1(1:NN/2));ylabel('Sh1(f)');
 subplot(4,1,4),;plot(f(1:NN/2),Sh2(1:NN/2));ylabel('Sh2(f)');
-sound(s1/max(abs(s1)),fs)
-pause(3)
-sound(s2/max(abs(s2)),fs)
-pause
-sound(x1/max(abs(x1)),fs)
-pause(3)
-sound(x2/max(abs(x2)),fs)
-pause
-sound(sh1/max(abs(sh1)),fs)
-pause(3)
-sound(sh2/max(abs(sh2)),fs)
+%sound(s1/max(abs(s1)),fs)
+%pause(3)
+%sound(s2/max(abs(s2)),fs)
+%pause
+%sound(x1/max(abs(x1)),fs)
+%pause(3)
+%sound(x2/max(abs(x2)),fs)
+%pause
+%sound(sh1/max(abs(sh1)),fs)
+%pause(3)
+%sound(sh2/max(abs(sh2)),fs)
+
+KCnames_X1_cleaned = sh1;
+KCnames_X2_cleaned = sh2;
+%KC_X3_cleaned = sh3;
+
+save Training_Data/BSS_Outputs/KCnames_X1_cleaned.mat;
+save Training_Data/BSS_Outputs/KCnames_X2_cleaned.mat;
+%save Training_Data/BSS_Outputs/KC_X3_cleaned.mat;
