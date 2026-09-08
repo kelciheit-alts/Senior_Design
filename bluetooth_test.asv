@@ -1,0 +1,9 @@
+clear;clc;
+
+s=serialport('serial1',9600); % create serial communication object
+
+fopen(s); % initiate bluetooth communication
+
+fprintf(s,1);
+pause(1);
+fclose(s); % Close bluetooth communication
