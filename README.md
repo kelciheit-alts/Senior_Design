@@ -5,6 +5,9 @@ The code itself aims to build an ANN model which received both pregenerated clea
 
 ## The basic idea of the project format:
 
+- README
+- LISCENCE
+- .gitattributes
 - Model Training
     - Prepocessed Input:
         - Training_Data/Clean_Inputs
@@ -15,9 +18,11 @@ The code itself aims to build an ANN model which received both pregenerated clea
         - Train_Model/SpeechDFTC                                             # used for labeling 
         - Train_Model/SPANN                                                  # used for creating weights
 - Live Model
-    - a
-        - aa
-        - bb
-    - b
-        - aa
-        - bb
+    - Test Files:
+        - test/sensor_test                                                   # used to test tactile sensors
+        - test/bluetooth_test                                                # used to test Bluetooth feedback
+        - test/motor_test                                                    # used to test and calibrate motors for hand gestures
+        - 
+    - Build Model:
+        - buildfile
+        - Launch_Model                                                       # used to launch project
