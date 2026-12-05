@@ -1,0 +1,1744 @@
+ Caravateanu_LAB8_task2_cgxe
+
+ Timestamp is 6ae8d0b3 (Mon Nov  2 12:04:35 2026)
+
+ Preferred load address is 0000000180000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00012570H .text$mn                CODE
+ 0001:00012570 00000036H .text$mn$00             CODE
+ 0001:000125a6 00000092H .text$x                 CODE
+ 0002:00000000 000003c0H .idata$5                DATA
+ 0002:000003c0 00000038H .00cfg                  DATA
+ 0002:000003f8 00000008H .CRT$XCA                DATA
+ 0002:00000400 00000008H .CRT$XCZ                DATA
+ 0002:00000408 00000008H .CRT$XIA                DATA
+ 0002:00000410 00000008H .CRT$XIZ                DATA
+ 0002:00000418 00000008H .CRT$XPA                DATA
+ 0002:00000420 00000008H .CRT$XPZ                DATA
+ 0002:00000428 00000008H .CRT$XTA                DATA
+ 0002:00000430 00000010H .CRT$XTZ                DATA
+ 0002:00000438 00000000H .gehcont$y              DATA
+ 0002:00000438 00000000H .gfids$y                DATA
+ 0002:00000440 00000540H .rdata                  DATA
+ 0002:00000980 00000080H .rdata$CastGuardVftablesA DATA
+ 0002:00000a00 00000080H .rdata$CastGuardVftablesC DATA
+ 0002:00000a80 00000180H .rdata$voltmd           DATA
+ 0002:00000c00 00000278H .rdata$zzzdbg           DATA
+ 0002:00000e78 00000008H .rtc$IAA                DATA
+ 0002:00000e80 00000008H .rtc$IZZ                DATA
+ 0002:00000e88 00000008H .rtc$TAA                DATA
+ 0002:00000e90 00000008H .rtc$TZZ                DATA
+ 0002:00000e98 00000988H .xdata                  DATA
+ 0002:00001820 00000088H .edata                  DATA
+ 0002:000018a8 000000f0H .idata$2                DATA
+ 0002:00001998 00000018H .idata$3                DATA
+ 0002:000019b0 000003c0H .idata$4                DATA
+ 0002:00001d70 000009e8H .idata$6                DATA
+ 0003:00000000 00006ac0H .data                   DATA
+ 0003:00006ac0 00000630H .bss                    DATA
+ 0004:00000000 00000b4cH .pdata                  DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000100       __guard_flags              0000000000000100     <absolute>
+ 0000:00000000       __ImageBase                0000000180000000     <linker-defined>
+ 0001:00000000       mexfilerequiredapiversion  0000000180001000 f   c_mexapi_version.obj
+ 0001:00000030       cgxe_Caravateanu_LAB8_task2_method_dispatcher 0000000180001030 f   Caravateanu_LAB8_task2_cgxe.obj
+ 0001:00000110       method_dispatcher_umDujtUCId2BRhH0lXm9OG 0000000180001110 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007cf0       cgxe_umDujtUCId2BRhH0lXm9OG_BuildInfoUpdate 0000000180008cf0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007f90       cgxe_umDujtUCId2BRhH0lXm9OG_fallback_info 0000000180008f90 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00008030       mexFunction                0000000180009030 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:00009ef0       _ssSetInputPortDirectFeedThroughFcn 000000018000aef0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000a060       _ssSetRWorkValueFcn        000000018000b060 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000a0e0       _ssGetRWorkValueFcn        000000018000b0e0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000a150       _ssSetIWorkValueFcn        000000018000b150 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000a1d0       _ssGetIWorkValueFcn        000000018000b1d0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000a240       _ssSetPWorkValueFcn        000000018000b240 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000a2c0       _ssGetPWorkValueFcn        000000018000b2c0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000a330       _ssGetInputPortSignalFcn   000000018000b330 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000a6c0       _ssGetInputPortBufferDstPortFcn 000000018000b6c0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000a740       _ssGetInputPortSignalPtrsFcn 000000018000b740 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000aad0       ssGetParameterTuningCompliance 000000018000bad0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ab40       _ssReadInputStringFcn      000000018000bb40 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000abb0       ssGetDTypeIdFromMxArray    000000018000bbb0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000acd0       ssWriteRTWMx2dMatParam     000000018000bcd0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ad60       ssWriteRTWMxVectParam      000000018000bd60 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ade0       ssWriteRTWParameters       000000018000bde0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000b3a0       ssWriteRTWParamSettings    000000018000c3a0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ba90       ssWriteRTWStr              000000018000ca90 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000baf0       ssWriteRTWWorkVect         000000018000caf0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000c050       ssWarning                  000000018000d050 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000c140       ssGetRootSS                000000018000d140 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000c200       ssGetParentSS              000000018000d200 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000c2c0       ssWriteRTWNameValuePair    000000018000d2c0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000c7c0       _ssSetInputPortMatrixDimensions 000000018000d7c0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000c910       _ssSetOutputPortMatrixDimensions 000000018000d910 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ca60       _ssSetInputPortVectorDimension 000000018000da60 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000cb10       _ssSetOutputPortVectorDimension 000000018000db10 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000cbc0       ssIsRunTimeParamTunable    000000018000dbc0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000cc30       ssGetSFuncBlockHandle      000000018000dc30 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000cca0       _ssGetCallSystemNumFcnCallDestinations 000000018000dca0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000cd10       _ssGetCurrentInputPortWidth 000000018000dd10 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ce50       _ssGetCurrentOutputPortWidth 000000018000de50 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000cf90       ssGetIsZeroCrossControlDisabled 000000018000df90 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d000       ssSetIsInputPortUsedForContZcSignal 000000018000e000 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d070       ssSetZcSignalIsZcElementDisc 000000018000e070 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d120       ssSetZcSignalName          000000018000e120 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d190       ssSetZcSignalWidth         000000018000e190 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d200       ssSetZcSignalZcEventType   000000018000e200 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d270       ssSetZcSignalType          000000018000e270 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d2e0       ssSetZcSignalZcTol         000000018000e2e0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d350       ssSetZcSignalNeedsEventNotification 000000018000e350 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d3c0       ssCreateAndAddZcSignalInfo 000000018000e3c0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d430       ssCloneAndAddZcSignalInfo  000000018000e430 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d4a0       ssGetNumZcSignals          000000018000e4a0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d510       ssGetZcSignalVector        000000018000e510 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d580       ssGetZcSignalName          000000018000e580 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d5f0       ssGetZcSignalWidth         000000018000e5f0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d660       ssGetZcSignalZcEventType   000000018000e660 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d6d0       ssGetZcSignalZcEvents      000000018000e6d0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d740       ssGetZcSignalType          000000018000e740 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d7b0       ssGetZcSignalZcTol         000000018000e7b0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d830       ssGetZcSignalNeedsEventNotification 000000018000e830 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d8a0       ssGetZcSignalIsZcElementDisc 000000018000e8a0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d940       ssGetIsInputPortElementContinuous 000000018000e940 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000d9e0       _ssGetAbsTol               000000018000e9e0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000da50       _ssSetStateAbsTol          000000018000ea50 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000db30       _ssSetInputPortReusableFcn 000000018000eb30 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000dc30       _ssSetOutputPortReusableFcn 000000018000ec30 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000dd30       _ssSetSymbolicDimsSupport  000000018000ed30 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000dda0       _ssRegisterSymbolicDimsExpr 000000018000eda0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000de20       _ssRegisterSymbolicDimsMATLABExpr 000000018000ee20 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000deb0       _ssRegisterSymbolicDims    000000018000eeb0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000df50       _ssRegisterSymbolicDimsString 000000018000ef50 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000dfd0       _ssRegisterSymbolicDimsIntValue 000000018000efd0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e040       _ssRegisterSymbolicEqualRelation 000000018000f040 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e0b0       _ssRegisterSymbolicEqualValue 000000018000f0b0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e120       _ssAmendLeadingSymbolicDims 000000018000f120 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e1a0       _ssAmendTrailingSymbolicDims 000000018000f1a0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e220       _ssRegisterSymbolicDimsPlus 000000018000f220 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e2a0       _ssRegisterSymbolicDimsMinus 000000018000f2a0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e320       _ssRegisterSymbolicDimsMultiply 000000018000f320 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e3a0       _ssRegisterSymbolicDimsDivide 000000018000f3a0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e420       _ssGetNumSymbolicDims      000000018000f420 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e490       _ssGetSymbolicDim          000000018000f490 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e510       _ssSetInputPortSymbolicDimsId 000000018000f510 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e580       _ssGetCompInputPortSymbolicDimsId 000000018000f580 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e5f0       _ssSetCompInputPortSymbolicDimsId 000000018000f5f0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e660       _ssSetOutputPortSymbolicDimsId 000000018000f660 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e6d0       _ssGetCompOutputPortSymbolicDimsId 000000018000f6d0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e740       _ssSetCompOutputPortSymbolicDimsId 000000018000f740 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e7b0       _ssGetDWorkSymbolicDimsId  000000018000f7b0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e820       _ssSetDWorkSymbolicDimsId  000000018000f820 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e890       _ssGetCompDWorkSymbolicDimsId 000000018000f890 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e900       _ssSetCompDWorkSymbolicDimsId 000000018000f900 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e970       _ssCreateSLCGStringBuffer  000000018000f970 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000e9e0       _ssAddToSLCGStringBuffer   000000018000f9e0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ea50       _ssGetPointerContainedData 000000018000fa50 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000eae0       _ssGetPointerContainedDataWidth 000000018000fae0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000eb70       _ssRegisterDynamicArrayDataTypeFcn 000000018000fb70 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ec10       _ssGetDynamicArrayContainedDataCurrentWidthFcn 000000018000fc10 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ece0       _ssGetDynamicArrayContainedDataFcn 000000018000fce0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000edb0       _ssGetInputPortDynamicArrayDataFcn 000000018000fdb0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ee70       _ssGetOutputPortDynamicArrayDataFcn 000000018000fe70 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ef30       _ssGetInputPortDynamicArrayContainedDataFcn 000000018000ff30 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000eff0       _ssGetOutputPortDynamicArrayContainedDataFcn 000000018000fff0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f0b0       _ssGetDynamicArrayDWorkContainedDataFcn 00000001800100b0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:00010be0       __local_stdio_printf_options 0000000180011be0 f i Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:00010bf0       _vsnprintf_l               0000000180011bf0 f i Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:00010c70       _vsprintf_l                0000000180011c70 f i Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:00010cc0       sprintf                    0000000180011cc0 f i Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:00010d0f       mxGetPr_800                0000000180011d0f f   libmx:libmx.dll
+ 0001:00010d15       mxSetCell_800              0000000180011d15 f   libmx:libmx.dll
+ 0001:00010d1b       mxSetFieldByNumber_800     0000000180011d1b f   libmx:libmx.dll
+ 0001:00010d21       mxCreateDoubleMatrix_800   0000000180011d21 f   libmx:libmx.dll
+ 0001:00010d27       mxCreateString_800         0000000180011d27 f   libmx:libmx.dll
+ 0001:00010d2d       mxCreateCellMatrix_800     0000000180011d2d f   libmx:libmx.dll
+ 0001:00010d33       mxCreateStructMatrix_800   0000000180011d33 f   libmx:libmx.dll
+ 0001:00010d39       mxGetNaN_800               0000000180011d39 f   libmx:libmx.dll
+ 0001:00010d3f       mxCalloc_800               0000000180011d3f f   libmx:libmx.dll
+ 0001:00010d45       mxGetM_800                 0000000180011d45 f   libmx:libmx.dll
+ 0001:00010d4b       mxGetClassID_800           0000000180011d4b f   libmx:libmx.dll
+ 0001:00010d51       mxGetData_800              0000000180011d51 f   libmx:libmx.dll
+ 0001:00010d57       mxIsNumeric_800            0000000180011d57 f   libmx:libmx.dll
+ 0001:00010d5d       mxIsChar_800               0000000180011d5d f   libmx:libmx.dll
+ 0001:00010d63       mxIsComplex_800            0000000180011d63 f   libmx:libmx.dll
+ 0001:00010d69       mxGetN_800                 0000000180011d69 f   libmx:libmx.dll
+ 0001:00010d6f       mxSetField_800             0000000180011d6f f   libmx:libmx.dll
+ 0001:00010d75       mxCreateNumericMatrix_800  0000000180011d75 f   libmx:libmx.dll
+ 0001:00010d7b       mxCreateDoubleScalar_800   0000000180011d7b f   libmx:libmx.dll
+ 0001:00010d81       mxGetString_800            0000000180011d81 f   libmx:libmx.dll
+ 0001:00010d87       mexWarnMsgTxt_800          0000000180011d87 f   libmex:libmex.dll
+ 0001:00010d8d       mexPrintf_800              0000000180011d8d f   libmex:libmex.dll
+ 0001:00010d93       mexCallMATLAB_800          0000000180011d93 f   libmex:libmex.dll
+ 0001:00010d99       mexUnlock_800              0000000180011d99 f   libmex:libmex.dll
+ 0001:00010d9f       mexIsLocked_800            0000000180011d9f f   libmex:libmex.dll
+ 0001:00010da5       muDoubleScalarAbs          0000000180011da5 f   libmwmathutil:libmwmathutil.dll
+ 0001:00010dab       muDoubleScalarCeil         0000000180011dab f   libmwmathutil:libmwmathutil.dll
+ 0001:00010db1       muDoubleScalarFloor        0000000180011db1 f   libmwmathutil:libmwmathutil.dll
+ 0001:00010db7       muDoubleScalarExp          0000000180011db7 f   libmwmathutil:libmwmathutil.dll
+ 0001:00010dbd       muDoubleScalarLog          0000000180011dbd f   libmwmathutil:libmwmathutil.dll
+ 0001:00010dc3       muDoubleScalarPower        0000000180011dc3 f   libmwmathutil:libmwmathutil.dll
+ 0001:00010dc9       muDoubleScalarSqrt         0000000180011dc9 f   libmwmathutil:libmwmathutil.dll
+ 0001:00010dcf       muDoubleScalarRem          0000000180011dcf f   libmwmathutil:libmwmathutil.dll
+ 0001:00010dd5       muDoubleScalarIsNaN        0000000180011dd5 f   libmwmathutil:libmwmathutil.dll
+ 0001:00010ddb       muDoubleScalarIsInf        0000000180011ddb f   libmwmathutil:libmwmathutil.dll
+ 0001:00010de1       emlrtAlias                 0000000180011de1 f   libemlrt:libemlrt.dll
+ 0001:00010de7       emlrtLicenseCheckR2022a    0000000180011de7 f   libemlrt:libemlrt.dll
+ 0001:00010ded       emlrtAssign                0000000180011ded f   libemlrt:libemlrt.dll
+ 0001:00010df3       emlrtCreateStructMatrix    0000000180011df3 f   libemlrt:libemlrt.dll
+ 0001:00010df9       emlrtCreateStructArray     0000000180011df9 f   libemlrt:libemlrt.dll
+ 0001:00010dff       emlrtGetFieldR2017b        0000000180011dff f   libemlrt:libemlrt.dll
+ 0001:00010e05       emlrtSetFieldR2017b        0000000180011e05 f   libemlrt:libemlrt.dll
+ 0001:00010e0b       emlrtCreateCellMatrix      0000000180011e0b f   libemlrt:libemlrt.dll
+ 0001:00010e11       emlrtSetCell               0000000180011e11 f   libemlrt:libemlrt.dll
+ 0001:00010e17       emlrtGetCell               0000000180011e17 f   libemlrt:libemlrt.dll
+ 0001:00010e1d       emlrtCreateNumericMatrix   0000000180011e1d f   libemlrt:libemlrt.dll
+ 0001:00010e23       emlrtCreateNumericArray    0000000180011e23 f   libemlrt:libemlrt.dll
+ 0001:00010e29       emlrtCreateDoubleScalar    0000000180011e29 f   libemlrt:libemlrt.dll
+ 0001:00010e2f       emlrtCreateLogicalScalar   0000000180011e2f f   libemlrt:libemlrt.dll
+ 0001:00010e35       emlrtCreateCharArray       0000000180011e35 f   libemlrt:libemlrt.dll
+ 0001:00010e3b       emlrtDestroyArray          0000000180011e3b f   libemlrt:libemlrt.dll
+ 0001:00010e41       emlrtCallMATLABR2012b      0000000180011e41 f   libemlrt:libemlrt.dll
+ 0001:00010e47       emlrtInitCharArrayR2013a   0000000180011e47 f   libemlrt:libemlrt.dll
+ 0001:00010e4d       emlrtCheckBuiltInR2012b    0000000180011e4d f   libemlrt:libemlrt.dll
+ 0001:00010e53       emlrtCheckStructR2012b     0000000180011e53 f   libemlrt:libemlrt.dll
+ 0001:00010e59       emlrtMxGetData             0000000180011e59 f   libemlrt:libemlrt.dll
+ 0001:00010e5f       emlrtMxGetLogicals         0000000180011e5f f   libemlrt:libemlrt.dll
+ 0001:00010e65       cgxertGetInputPortSignal   0000000180011e65 f   libmwcgxert:libmwcgxert.dll
+ 0001:00010e6b       cgxertGetOutputPortSignal  0000000180011e6b f   libmwcgxert:libmwcgxert.dll
+ 0001:00010e71       cgxertGetRunTimeParamInfoData 0000000180011e71 f   libmwcgxert:libmwcgxert.dll
+ 0001:00010e77       cgxertGetRuntimeInstance   0000000180011e77 f   libmwcgxert:libmwcgxert.dll
+ 0001:00010e7d       cgxertSetRuntimeInstance   0000000180011e7d f   libmwcgxert:libmwcgxert.dll
+ 0001:00010e83       cgxertGetEMLRTCtx          0000000180011e83 f   libmwcgxert:libmwcgxert.dll
+ 0001:00010e89       cgxertSetGcb               0000000180011e89 f   libmwcgxert:libmwcgxert.dll
+ 0001:00010e8f       cgxertRestoreGcb           0000000180011e8f f   libmwcgxert:libmwcgxert.dll
+ 0001:00010e98       __raise_securityfailure    0000000180011e98 f   MSVCRT:gs_report.obj
+ 0001:00010ecc       __report_gsfailure         0000000180011ecc f   MSVCRT:gs_report.obj
+ 0001:00010fa0       __report_rangecheckfailure 0000000180011fa0 f   MSVCRT:gs_report.obj
+ 0001:00010fb4       __report_securityfailure   0000000180011fb4 f   MSVCRT:gs_report.obj
+ 0001:00011054       __report_securityfailureEx 0000000180012054 f   MSVCRT:gs_report.obj
+ 0001:00011248       __GSHandlerCheck           0000000180012248 f   MSVCRT:gshandler.obj
+ 0001:00011268       __GSHandlerCheckCommon     0000000180012268 f   MSVCRT:gshandler.obj
+ 0001:000112e0       __security_check_cookie    00000001800122e0 f   MSVCRT:amdsecgs.obj
+ 0001:0001162c       _CRT_INIT                  000000018001262c f   MSVCRT:dll_dllmain.obj
+ 0001:00011634       _DllMainCRTStartup         0000000180012634 f   MSVCRT:dll_dllmain.obj
+ 0001:000116e0       __security_init_cookie     00000001800126e0 f   MSVCRT:gs_support.obj
+ 0001:0001178c       DllMain                    000000018001278c f   MSVCRT:dll_dllmain_stub.obj
+ 0001:000117b0       ?__scrt_initialize_type_info@@YAXXZ 00000001800127b0 f   MSVCRT:tncleanup.obj
+ 0001:000117c0       ?__scrt_uninitialize_type_info@@YAXXZ 00000001800127c0 f   MSVCRT:tncleanup.obj
+ 0001:000117cc       __local_stdio_scanf_options 00000001800127cc f i MSVCRT:default_local_stdio_options.obj
+ 0001:000117d4       __scrt_initialize_default_local_stdio_options 00000001800127d4 f   MSVCRT:default_local_stdio_options.obj
+ 0001:000117f0       ?configure_argv@__scrt_narrow_argv_policy@@SAHXZ 00000001800127f0 f i MSVCRT:utility.obj
+ 0001:00011850       ?initialize_environment@__scrt_narrow_environment_policy@@SAHXZ 0000000180012850 f i MSVCRT:utility.obj
+ 0001:00011888       NtCurrentTeb               0000000180012888 f i MSVCRT:utility.obj
+ 0001:00011894       __scrt_acquire_startup_lock 0000000180012894 f   MSVCRT:utility.obj
+ 0001:000118d0       __scrt_dllmain_after_initialize_c 00000001800128d0 f   MSVCRT:utility.obj
+ 0001:00011904       __scrt_dllmain_before_initialize_c 0000000180012904 f   MSVCRT:utility.obj
+ 0001:0001191c       __scrt_dllmain_crt_thread_attach 000000018001291c f   MSVCRT:utility.obj
+ 0001:00011944       __scrt_dllmain_crt_thread_detach 0000000180012944 f   MSVCRT:utility.obj
+ 0001:0001195c       __scrt_dllmain_exception_filter 000000018001295c f   MSVCRT:utility.obj
+ 0001:000119bc       __scrt_dllmain_uninitialize_c 00000001800129bc f   MSVCRT:utility.obj
+ 0001:000119ec       __scrt_dllmain_uninitialize_critical 00000001800129ec f   MSVCRT:utility.obj
+ 0001:00011a00       __scrt_initialize_crt      0000000180012a00 f   MSVCRT:utility.obj
+ 0001:00011a3c       __scrt_initialize_onexit_tables 0000000180012a3c f   MSVCRT:utility.obj
+ 0001:00011ac8       __scrt_is_nonwritable_in_current_image 0000000180012ac8 f   MSVCRT:utility.obj
+ 0001:00011b60       __scrt_release_startup_lock 0000000180012b60 f   MSVCRT:utility.obj
+ 0001:00011b84       __scrt_uninitialize_crt    0000000180012b84 f   MSVCRT:utility.obj
+ 0001:00011bb0       _onexit                    0000000180012bb0 f   MSVCRT:utility.obj
+ 0001:00011bec       at_quick_exit              0000000180012bec f   MSVCRT:utility.obj
+ 0001:00011c0c       atexit                     0000000180012c0c f   MSVCRT:utility.obj
+ 0001:00011c24       __scrt_get_dyn_tls_init_callback 0000000180012c24 f   MSVCRT:dyn_tls_init.obj
+ 0001:00011c2c       __crt_debugger_hook        0000000180012c2c f   MSVCRT:utility_desktop.obj
+ 0001:00011c34       __scrt_fastfail            0000000180012c34 f   MSVCRT:utility_desktop.obj
+ 0001:00011d7c       __scrt_get_show_window_mode 0000000180012d7c f   MSVCRT:utility_desktop.obj
+ 0001:00011db8       __scrt_initialize_mta      0000000180012db8 f   MSVCRT:utility_desktop.obj
+ 0001:00011dc0       __scrt_initialize_winrt    0000000180012dc0 f   MSVCRT:utility_desktop.obj
+ 0001:00011dc4       __scrt_is_managed_app      0000000180012dc4 f   MSVCRT:utility_desktop.obj
+ 0001:00011e18       __scrt_set_unhandled_exception_filter 0000000180012e18 f   MSVCRT:utility_desktop.obj
+ 0001:00011e28       __scrt_exe_initialize_mta  0000000180012e28 f   MSVCRT:utility_desktop.obj
+ 0001:00011e28       __scrt_stub_for_initialize_mta 0000000180012e28 f   MSVCRT:utility_desktop.obj
+ 0001:00011e2c       __scrt_unhandled_exception_filter 0000000180012e2c f   MSVCRT:utility_desktop.obj
+ 0001:00011e88       _RTC_Initialize            0000000180012e88 f   MSVCRT:initsect.obj
+ 0001:00011ec4       _RTC_Terminate             0000000180012ec4 f   MSVCRT:initsect.obj
+ 0001:00011f00       _guard_check_icall_nop     0000000180012f00 f i MSVCRT:guard_support.obj
+ 0001:00011f04       ReadNoFence64              0000000180012f04 f i MSVCRT:guard_support.obj
+ 0001:00011f08       ReadPointerNoFence         0000000180012f08 f i MSVCRT:guard_support.obj
+ 0001:00011f0c       __castguard_check_failure_debugbreak 0000000180012f0c f i MSVCRT:guard_support.obj
+ 0001:00011f28       __castguard_check_failure_fastfail 0000000180012f28 f i MSVCRT:guard_support.obj
+ 0001:00011f4c       __castguard_check_failure_nop 0000000180012f4c f i MSVCRT:guard_support.obj
+ 0001:00011f50       __castguard_check_failure_os_handled 0000000180012f50 f i MSVCRT:guard_support.obj
+ 0001:00011f9c       __castguard_check_failure_user_handled 0000000180012f9c f i MSVCRT:guard_support.obj
+ 0001:00012010       __castguard_set_user_handler 0000000180013010 f i MSVCRT:guard_support.obj
+ 0001:0001201c       __castguard_slow_path_check_debugbreak 000000018001301c f i MSVCRT:guard_support.obj
+ 0001:00012050       __castguard_slow_path_check_fastfail 0000000180013050 f i MSVCRT:guard_support.obj
+ 0001:0001208c       __castguard_slow_path_check_nop 000000018001308c f i MSVCRT:guard_support.obj
+ 0001:00012090       __castguard_slow_path_check_os_handled 0000000180013090 f i MSVCRT:guard_support.obj
+ 0001:000120dc       __castguard_slow_path_check_user_handled 00000001800130dc f i MSVCRT:guard_support.obj
+ 0001:00012148       _guard_icall_checks_enforced 0000000180013148 f i MSVCRT:guard_support.obj
+ 0001:00012160       _guard_rf_checks_enforced  0000000180013160 f i MSVCRT:guard_support.obj
+ 0001:00012164       __isa_available_init       0000000180013164 f   MSVCRT:cpu_disp.obj
+ 0001:00012430       _get_startup_argv_mode     0000000180013430 f   MSVCRT:argv_mode.obj
+ 0001:00012438       __scrt_is_ucrt_dll_in_use  0000000180013438 f   MSVCRT:ucrt_detection.obj
+ 0001:00012450       RtlCaptureContext          0000000180013450 f   kernel32:KERNEL32.dll
+ 0001:00012456       RtlLookupFunctionEntry     0000000180013456 f   kernel32:KERNEL32.dll
+ 0001:0001245c       RtlVirtualUnwind           000000018001345c f   kernel32:KERNEL32.dll
+ 0001:00012462       UnhandledExceptionFilter   0000000180013462 f   kernel32:KERNEL32.dll
+ 0001:00012468       SetUnhandledExceptionFilter 0000000180013468 f   kernel32:KERNEL32.dll
+ 0001:0001246e       GetCurrentProcess          000000018001346e f   kernel32:KERNEL32.dll
+ 0001:00012474       TerminateProcess           0000000180013474 f   kernel32:KERNEL32.dll
+ 0001:0001247a       IsProcessorFeaturePresent  000000018001347a f   kernel32:KERNEL32.dll
+ 0001:00012480       QueryPerformanceCounter    0000000180013480 f   kernel32:KERNEL32.dll
+ 0001:00012486       GetCurrentProcessId        0000000180013486 f   kernel32:KERNEL32.dll
+ 0001:0001248c       GetCurrentThreadId         000000018001348c f   kernel32:KERNEL32.dll
+ 0001:00012492       GetSystemTimeAsFileTime    0000000180013492 f   kernel32:KERNEL32.dll
+ 0001:00012498       DisableThreadLibraryCalls  0000000180013498 f   kernel32:KERNEL32.dll
+ 0001:0001249e       InitializeSListHead        000000018001349e f   kernel32:KERNEL32.dll
+ 0001:000124a4       IsDebuggerPresent          00000001800134a4 f   kernel32:KERNEL32.dll
+ 0001:000124aa       GetStartupInfoW            00000001800134aa f   kernel32:KERNEL32.dll
+ 0001:000124b0       GetModuleHandleW           00000001800134b0 f   kernel32:KERNEL32.dll
+ 0001:000124b6       memcpy                     00000001800134b6 f   vcruntime:VCRUNTIME140.dll
+ 0001:000124bc       __C_specific_handler       00000001800134bc f   vcruntime:VCRUNTIME140.dll
+ 0001:000124c2       __std_type_info_destroy_list 00000001800134c2 f   vcruntime:VCRUNTIME140.dll
+ 0001:000124c8       __current_exception        00000001800134c8 f   vcruntime:VCRUNTIME140.dll
+ 0001:000124ce       __current_exception_context 00000001800134ce f   vcruntime:VCRUNTIME140.dll
+ 0001:000124d4       memset                     00000001800134d4 f   vcruntime:VCRUNTIME140.dll
+ 0001:000124da       calloc                     00000001800134da f   ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0001:000124e0       free                       00000001800134e0 f   ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0001:000124e6       _localtime64               00000001800134e6 f   ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0001:000124ec       _time64                    00000001800134ec f   ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0001:000124f2       strcmp                     00000001800134f2 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:000124f8       strlen                     00000001800134f8 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:000124fe       __stdio_common_vsprintf    00000001800134fe f   ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0001:00012504       malloc                     0000000180013504 f   ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0001:0001250a       _initterm                  000000018001350a f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00012510       _initterm_e                0000000180013510 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00012516       _seh_filter_dll            0000000180013516 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001251c       _configure_narrow_argv     000000018001351c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00012522       _initialize_narrow_environment 0000000180013522 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00012528       _initialize_onexit_table   0000000180013528 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001252e       _register_onexit_function  000000018001352e f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00012534       _execute_onexit_table      0000000180013534 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001253a       _crt_atexit                000000018001353a f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00012540       _crt_at_quick_exit         0000000180013540 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00012546       _cexit                     0000000180013546 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0001254c       terminate                  000000018001354c f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:00012554       __acrt_initialize          0000000180013554 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012554       __scrt_stub_for_acrt_initialize 0000000180013554 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012554       __vcrt_initialize          0000000180013554 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012558       __acrt_thread_attach       0000000180013558 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012558       __scrt_stub_for_acrt_thread_attach 0000000180013558 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012558       __vcrt_thread_attach       0000000180013558 f   MSVCRT:ucrt_stubs.obj
+ 0001:0001255c       __acrt_thread_detach       000000018001355c f   MSVCRT:ucrt_stubs.obj
+ 0001:0001255c       __scrt_stub_for_acrt_thread_detach 000000018001355c f   MSVCRT:ucrt_stubs.obj
+ 0001:0001255c       __vcrt_thread_detach       000000018001355c f   MSVCRT:ucrt_stubs.obj
+ 0001:00012560       __acrt_uninitialize        0000000180013560 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012560       __scrt_stub_for_acrt_uninitialize 0000000180013560 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012560       __vcrt_uninitialize        0000000180013560 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012564       __acrt_uninitialize_critical 0000000180013564 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012564       __scrt_stub_for_acrt_uninitialize_critical 0000000180013564 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012564       __vcrt_uninitialize_critical 0000000180013564 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012568       __scrt_stub_for_is_c_termination_complete 0000000180013568 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012568       _is_c_termination_complete 0000000180013568 f   MSVCRT:ucrt_stubs.obj
+ 0001:00012580       _guard_dispatch_icall_nop  0000000180013580 f   MSVCRT:guard_dispatch.obj
+ 0001:000125a0       _guard_xfg_dispatch_icall_nop 00000001800135a0 f   MSVCRT:guard_xfg_dispatch.obj
+ 0002:00000000       __imp_InitializeSListHead  0000000180014000     kernel32:KERNEL32.dll
+ 0002:00000008       __imp_RtlLookupFunctionEntry 0000000180014008     kernel32:KERNEL32.dll
+ 0002:00000010       __imp_RtlCaptureContext    0000000180014010     kernel32:KERNEL32.dll
+ 0002:00000018       __imp_UnhandledExceptionFilter 0000000180014018     kernel32:KERNEL32.dll
+ 0002:00000020       __imp_SetUnhandledExceptionFilter 0000000180014020     kernel32:KERNEL32.dll
+ 0002:00000028       __imp_GetCurrentProcess    0000000180014028     kernel32:KERNEL32.dll
+ 0002:00000030       __imp_TerminateProcess     0000000180014030     kernel32:KERNEL32.dll
+ 0002:00000038       __imp_IsProcessorFeaturePresent 0000000180014038     kernel32:KERNEL32.dll
+ 0002:00000040       __imp_QueryPerformanceCounter 0000000180014040     kernel32:KERNEL32.dll
+ 0002:00000048       __imp_GetCurrentProcessId  0000000180014048     kernel32:KERNEL32.dll
+ 0002:00000050       __imp_GetCurrentThreadId   0000000180014050     kernel32:KERNEL32.dll
+ 0002:00000058       __imp_GetSystemTimeAsFileTime 0000000180014058     kernel32:KERNEL32.dll
+ 0002:00000060       __imp_DisableThreadLibraryCalls 0000000180014060     kernel32:KERNEL32.dll
+ 0002:00000068       __imp_RtlVirtualUnwind     0000000180014068     kernel32:KERNEL32.dll
+ 0002:00000070       __imp_IsDebuggerPresent    0000000180014070     kernel32:KERNEL32.dll
+ 0002:00000078       __imp_GetStartupInfoW      0000000180014078     kernel32:KERNEL32.dll
+ 0002:00000080       __imp_GetModuleHandleW     0000000180014080     kernel32:KERNEL32.dll
+ 0002:00000088       \177KERNEL32_NULL_THUNK_DATA 0000000180014088     kernel32:KERNEL32.dll
+ 0002:00000090       __imp___std_type_info_destroy_list 0000000180014090     vcruntime:VCRUNTIME140.dll
+ 0002:00000098       __imp_memcpy               0000000180014098     vcruntime:VCRUNTIME140.dll
+ 0002:000000a0       __imp___C_specific_handler 00000001800140a0     vcruntime:VCRUNTIME140.dll
+ 0002:000000a8       __imp_memset               00000001800140a8     vcruntime:VCRUNTIME140.dll
+ 0002:000000b0       __imp___current_exception  00000001800140b0     vcruntime:VCRUNTIME140.dll
+ 0002:000000b8       __imp___current_exception_context 00000001800140b8     vcruntime:VCRUNTIME140.dll
+ 0002:000000c0       \177VCRUNTIME140_NULL_THUNK_DATA 00000001800140c0     vcruntime:VCRUNTIME140.dll
+ 0002:000000c8       __imp_malloc               00000001800140c8     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000d0       __imp_calloc               00000001800140d0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000d8       __imp_free                 00000001800140d8     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000e0       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 00000001800140e0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000e8       __imp__cexit               00000001800140e8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000f0       __imp_terminate            00000001800140f0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000f8       __imp__crt_at_quick_exit   00000001800140f8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000100       __imp__crt_atexit          0000000180014100     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000108       __imp__initterm            0000000180014108     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000110       __imp__initterm_e          0000000180014110     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000118       __imp__seh_filter_dll      0000000180014118     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000120       __imp__configure_narrow_argv 0000000180014120     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000128       __imp__initialize_narrow_environment 0000000180014128     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000130       __imp__execute_onexit_table 0000000180014130     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000138       __imp__register_onexit_function 0000000180014138     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000140       __imp__initialize_onexit_table 0000000180014140     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000148       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 0000000180014148     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000150       __imp___stdio_common_vsprintf 0000000180014150     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000158       \177api-ms-win-crt-stdio-l1-1-0_NULL_THUNK_DATA 0000000180014158     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000160       __imp_strcmp               0000000180014160     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000168       __imp_strlen               0000000180014168     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000170       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 0000000180014170     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000178       __imp__localtime64         0000000180014178     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:00000180       __imp__time64              0000000180014180     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:00000188       \177api-ms-win-crt-time-l1-1-0_NULL_THUNK_DATA 0000000180014188     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:00000190       __imp_emlrtCreateDoubleScalar 0000000180014190     libemlrt:libemlrt.dll
+ 0002:00000198       __imp_emlrtCreateLogicalScalar 0000000180014198     libemlrt:libemlrt.dll
+ 0002:000001a0       __imp_emlrtCreateCharArray 00000001800141a0     libemlrt:libemlrt.dll
+ 0002:000001a8       __imp_emlrtDestroyArray    00000001800141a8     libemlrt:libemlrt.dll
+ 0002:000001b0       __imp_emlrtCallMATLABR2012b 00000001800141b0     libemlrt:libemlrt.dll
+ 0002:000001b8       __imp_emlrtInitCharArrayR2013a 00000001800141b8     libemlrt:libemlrt.dll
+ 0002:000001c0       __imp_emlrtCreateNumericArray 00000001800141c0     libemlrt:libemlrt.dll
+ 0002:000001c8       __imp_emlrtCheckStructR2012b 00000001800141c8     libemlrt:libemlrt.dll
+ 0002:000001d0       __imp_emlrtMxGetData       00000001800141d0     libemlrt:libemlrt.dll
+ 0002:000001d8       __imp_emlrtMxGetLogicals   00000001800141d8     libemlrt:libemlrt.dll
+ 0002:000001e0       __imp_emlrtCreateNumericMatrix 00000001800141e0     libemlrt:libemlrt.dll
+ 0002:000001e8       __imp_emlrtAssign          00000001800141e8     libemlrt:libemlrt.dll
+ 0002:000001f0       __imp_emlrtLicenseCheckR2022a 00000001800141f0     libemlrt:libemlrt.dll
+ 0002:000001f8       __imp_emlrtAlias           00000001800141f8     libemlrt:libemlrt.dll
+ 0002:00000200       __imp_emlrtGetCell         0000000180014200     libemlrt:libemlrt.dll
+ 0002:00000208       __imp_emlrtSetCell         0000000180014208     libemlrt:libemlrt.dll
+ 0002:00000210       __imp_emlrtCreateStructMatrix 0000000180014210     libemlrt:libemlrt.dll
+ 0002:00000218       __imp_emlrtSetFieldR2017b  0000000180014218     libemlrt:libemlrt.dll
+ 0002:00000220       __imp_emlrtGetFieldR2017b  0000000180014220     libemlrt:libemlrt.dll
+ 0002:00000228       __imp_emlrtCheckBuiltInR2012b 0000000180014228     libemlrt:libemlrt.dll
+ 0002:00000230       __imp_emlrtCreateStructArray 0000000180014230     libemlrt:libemlrt.dll
+ 0002:00000238       __imp_emlrtCreateCellMatrix 0000000180014238     libemlrt:libemlrt.dll
+ 0002:00000240       \177libemlrt_NULL_THUNK_DATA 0000000180014240     libemlrt:libemlrt.dll
+ 0002:00000248       __imp_mexIsLocked_800      0000000180014248     libmex:libmex.dll
+ 0002:00000250       __imp_mexUnlock_800        0000000180014250     libmex:libmex.dll
+ 0002:00000258       __imp_mexPrintf_800        0000000180014258     libmex:libmex.dll
+ 0002:00000260       __imp_mexWarnMsgTxt_800    0000000180014260     libmex:libmex.dll
+ 0002:00000268       __imp_mexCallMATLAB_800    0000000180014268     libmex:libmex.dll
+ 0002:00000270       \177libmex_NULL_THUNK_DATA 0000000180014270     libmex:libmex.dll
+ 0002:00000278       __imp_cgxertGetRunTimeParamInfoData 0000000180014278     libmwcgxert:libmwcgxert.dll
+ 0002:00000280       __imp_cgxertGetRuntimeInstance 0000000180014280     libmwcgxert:libmwcgxert.dll
+ 0002:00000288       __imp_cgxertGetInputPortSignal 0000000180014288     libmwcgxert:libmwcgxert.dll
+ 0002:00000290       __imp_cgxertSetRuntimeInstance 0000000180014290     libmwcgxert:libmwcgxert.dll
+ 0002:00000298       __imp_cgxertGetEMLRTCtx    0000000180014298     libmwcgxert:libmwcgxert.dll
+ 0002:000002a0       __imp_cgxertRestoreGcb     00000001800142a0     libmwcgxert:libmwcgxert.dll
+ 0002:000002a8       __imp_cgxertSetGcb         00000001800142a8     libmwcgxert:libmwcgxert.dll
+ 0002:000002b0       __imp_cgxertGetOutputPortSignal 00000001800142b0     libmwcgxert:libmwcgxert.dll
+ 0002:000002b8       \177libmwcgxert_NULL_THUNK_DATA 00000001800142b8     libmwcgxert:libmwcgxert.dll
+ 0002:000002c0       __imp_muDoubleScalarLog    00000001800142c0     libmwmathutil:libmwmathutil.dll
+ 0002:000002c8       __imp_muDoubleScalarExp    00000001800142c8     libmwmathutil:libmwmathutil.dll
+ 0002:000002d0       __imp_muDoubleScalarFloor  00000001800142d0     libmwmathutil:libmwmathutil.dll
+ 0002:000002d8       __imp_muDoubleScalarCeil   00000001800142d8     libmwmathutil:libmwmathutil.dll
+ 0002:000002e0       __imp_muDoubleScalarAbs    00000001800142e0     libmwmathutil:libmwmathutil.dll
+ 0002:000002e8       __imp_muDoubleScalarPower  00000001800142e8     libmwmathutil:libmwmathutil.dll
+ 0002:000002f0       __imp_muDoubleScalarSqrt   00000001800142f0     libmwmathutil:libmwmathutil.dll
+ 0002:000002f8       __imp_muDoubleScalarRem    00000001800142f8     libmwmathutil:libmwmathutil.dll
+ 0002:00000300       __imp_muDoubleScalarIsNaN  0000000180014300     libmwmathutil:libmwmathutil.dll
+ 0002:00000308       __imp_muDoubleScalarIsInf  0000000180014308     libmwmathutil:libmwmathutil.dll
+ 0002:00000310       \177libmwmathutil_NULL_THUNK_DATA 0000000180014310     libmwmathutil:libmwmathutil.dll
+ 0002:00000318       __imp_mxSetCell_800        0000000180014318     libmx:libmx.dll
+ 0002:00000320       __imp_mxGetString_800      0000000180014320     libmx:libmx.dll
+ 0002:00000328       __imp_mxCreateDoubleScalar_800 0000000180014328     libmx:libmx.dll
+ 0002:00000330       __imp_mxCreateNumericMatrix_800 0000000180014330     libmx:libmx.dll
+ 0002:00000338       __imp_mxSetField_800       0000000180014338     libmx:libmx.dll
+ 0002:00000340       __imp_mxGetN_800           0000000180014340     libmx:libmx.dll
+ 0002:00000348       __imp_mxIsComplex_800      0000000180014348     libmx:libmx.dll
+ 0002:00000350       __imp_mxIsChar_800         0000000180014350     libmx:libmx.dll
+ 0002:00000358       __imp_mxIsNumeric_800      0000000180014358     libmx:libmx.dll
+ 0002:00000360       __imp_mxGetData_800        0000000180014360     libmx:libmx.dll
+ 0002:00000368       __imp_mxGetClassID_800     0000000180014368     libmx:libmx.dll
+ 0002:00000370       __imp_mxGetM_800           0000000180014370     libmx:libmx.dll
+ 0002:00000378       __imp_mxCalloc_800         0000000180014378     libmx:libmx.dll
+ 0002:00000380       __imp_mxGetNaN_800         0000000180014380     libmx:libmx.dll
+ 0002:00000388       __imp_mxCreateStructMatrix_800 0000000180014388     libmx:libmx.dll
+ 0002:00000390       __imp_mxCreateCellMatrix_800 0000000180014390     libmx:libmx.dll
+ 0002:00000398       __imp_mxCreateString_800   0000000180014398     libmx:libmx.dll
+ 0002:000003a0       __imp_mxCreateDoubleMatrix_800 00000001800143a0     libmx:libmx.dll
+ 0002:000003a8       __imp_mxSetFieldByNumber_800 00000001800143a8     libmx:libmx.dll
+ 0002:000003b0       __imp_mxGetPr_800          00000001800143b0     libmx:libmx.dll
+ 0002:000003b8       \177libmx_NULL_THUNK_DATA  00000001800143b8     libmx:libmx.dll
+ 0002:000003c0       __guard_check_icall_fptr   00000001800143c0     MSVCRT:guard_support.obj
+ 0002:000003c8       __guard_xfg_check_icall_fptr 00000001800143c8     MSVCRT:guard_support.obj
+ 0002:000003d0       __guard_dispatch_icall_fptr 00000001800143d0     MSVCRT:guard_support.obj
+ 0002:000003d8       __guard_xfg_dispatch_icall_fptr 00000001800143d8     MSVCRT:guard_support.obj
+ 0002:000003e0       __guard_xfg_table_dispatch_icall_fptr 00000001800143e0     MSVCRT:guard_support.obj
+ 0002:000003e8       __castguard_check_failure_os_handled_fptr 00000001800143e8     MSVCRT:guard_support.obj
+ 0002:000003f0       __guard_memcpy_fptr        00000001800143f0     vcruntime:softmemtag.obj
+ 0002:000003f8       __xc_a                     00000001800143f8     MSVCRT:initializers.obj
+ 0002:00000400       __xc_z                     0000000180014400     MSVCRT:initializers.obj
+ 0002:00000408       __xi_a                     0000000180014408     MSVCRT:initializers.obj
+ 0002:00000410       __xi_z                     0000000180014410     MSVCRT:initializers.obj
+ 0002:00000418       __xp_a                     0000000180014418     MSVCRT:initializers.obj
+ 0002:00000420       __xp_z                     0000000180014420     MSVCRT:initializers.obj
+ 0002:00000428       __xt_a                     0000000180014428     MSVCRT:initializers.obj
+ 0002:00000430       __xt_z                     0000000180014430     MSVCRT:initializers.obj
+ 0002:00000600       __real@0000000000000000    0000000180014600     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000608       __real@3ca0000000000000    0000000180014608     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000610       __real@3cb0000000000000    0000000180014610     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000618       __real@3defffffffffffff    0000000180014618     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000620       __real@3e00000000000000    0000000180014620     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000628       __real@3e00000000200000    0000000180014628     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000630       __real@3f940d92e5a05850    0000000180014630     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000638       __real@3fd183aa6c20e8bc    0000000180014638     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000640       __real@3fdf39bd90efa6ec    0000000180014640     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000648       __real@3fe0000000000000    0000000180014648     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000650       __real@3fef01751555d29a    0000000180014650     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000658       __real@3ff0000000000000    0000000180014658     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000660       __real@3ff4d1b4fe79ee03    0000000180014660     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000668       __real@4000000000000000    0000000180014668     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000670       __real@40063748a159817c    0000000180014670     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000678       __real@400d3bb48209ad36    0000000180014678     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000680       __real@4010000000000000    0000000180014680     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000688       __real@4024000000000000    0000000180014688     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000690       __real@4028c070b8cfbfc6    0000000180014690     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000698       __real@40295aa79bbadc0a    0000000180014698     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006a0       __real@404e000000000000    00000001800146a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006a8       __real@4050c00000000000    00000001800146a8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006b0       __real@4059000000000000    00000001800146b0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006b8       __real@4076d00000000000    00000001800146b8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006c0       __real@4079000000000000    00000001800146c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006c8       __real@40ac200000000000    00000001800146c8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006d0       __real@40f5180000000000    00000001800146d0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006d8       __real@41607ac000000000    00000001800146d8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006e0       __real@4170000000000000    00000001800146e0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006e8       __real@4190000000000000    00000001800146e8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006f0       __real@41dfffffffc00000    00000001800146f0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000006f8       __real@bfe0000000000000    00000001800146f8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000700       __real@c000000000000000    0000000180014700     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000710       __xmm@80000000000000008000000000000000 0000000180014710     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000720       DYNAMIC_DIMENSION_DEF      0000000180014720     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000738       __real@41602cbca0000000    0000000180014738     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000740       __real@41c1951857800000    0000000180014740     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000748       __real@41cc8c2f26800000    0000000180014748     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000750       __real@41d261ee8dc00000    0000000180014750     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000758       __real@41d70451a4000000    0000000180014758     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000760       __real@41d874b7d5c00000    0000000180014760     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000768       __real@41d8e465b9c00000    0000000180014768     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000770       __real@41d90a8e75400000    0000000180014770     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000778       __real@41dc67f553c00000    0000000180014778     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000780       __real@41ddde0208400000    0000000180014780     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000788       __real@41e13401bfc00000    0000000180014788     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000790       __real@41e1ee941ea00000    0000000180014790     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00000798       __real@41e2069ed9a00000    0000000180014798     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000007a0       __real@41e26284d0600000    00000001800147a0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000007a8       __real@41e32c1967c00000    00000001800147a8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000007b0       __real@41e5b0b712600000    00000001800147b0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000007b8       __real@41ec7cae9c600000    00000001800147b8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000007c0       __real@bff0000000000000    00000001800147c0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000007d8       _pDefaultRawDllMain        00000001800147d8     MSVCRT:dll_dllmain.obj
+ 0002:000007d8       _pRawDllMain               00000001800147d8     MSVCRT:dll_dllmain.obj
+ 0002:000007e0       __xmm@ffffffffffffffffffffffffffffffff 00000001800147e0     MSVCRT:utility.obj
+ 0002:000007f0       _load_config_used          00000001800147f0     MSVCRT:loadcfg.obj
+ 0002:00000980       __CastGuardVftablesStart   0000000180014980     MSVCRT:guard_support.obj
+ 0002:00000a00       __CastGuardVftablesEnd     0000000180014a00     MSVCRT:guard_support.obj
+ 0002:00000a80       __volatile_metadata        0000000180014a80     <linker-defined>
+ 0002:00000e78       __rtc_iaa                  0000000180014e78     MSVCRT:initsect.obj
+ 0002:00000e80       __rtc_izz                  0000000180014e80     MSVCRT:initsect.obj
+ 0002:00000e88       __rtc_taa                  0000000180014e88     MSVCRT:initsect.obj
+ 0002:00000e90       __rtc_tzz                  0000000180014e90     MSVCRT:initsect.obj
+ 0002:000018a8       __IMPORT_DESCRIPTOR_libmx  00000001800158a8     libmx:libmx.dll
+ 0002:000018bc       __IMPORT_DESCRIPTOR_libmex 00000001800158bc     libmex:libmex.dll
+ 0002:000018d0       __IMPORT_DESCRIPTOR_libmwmathutil 00000001800158d0     libmwmathutil:libmwmathutil.dll
+ 0002:000018e4       __IMPORT_DESCRIPTOR_libemlrt 00000001800158e4     libemlrt:libemlrt.dll
+ 0002:000018f8       __IMPORT_DESCRIPTOR_libmwcgxert 00000001800158f8     libmwcgxert:libmwcgxert.dll
+ 0002:0000190c       __IMPORT_DESCRIPTOR_KERNEL32 000000018001590c     kernel32:KERNEL32.dll
+ 0002:00001920       __IMPORT_DESCRIPTOR_VCRUNTIME140 0000000180015920     vcruntime:VCRUNTIME140.dll
+ 0002:00001934       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 0000000180015934     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00001948       __IMPORT_DESCRIPTOR_api-ms-win-crt-time-l1-1-0 0000000180015948     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:0000195c       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 000000018001595c     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00001970       __IMPORT_DESCRIPTOR_api-ms-win-crt-stdio-l1-1-0 0000000180015970     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00001984       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 0000000180015984     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00001998       __NULL_IMPORT_DESCRIPTOR   0000000180015998     libmx:libmx.dll
+ 0003:00004710       DYNAMIC_DIMENSION          000000018001b710     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006a40       __security_cookie          000000018001da40     MSVCRT:gs_cookie.obj
+ 0003:00006a80       __security_cookie_complement 000000018001da80     MSVCRT:gs_cookie.obj
+ 0003:00006a88       _fltused                   000000018001da88     MSVCRT:fltused.obj
+ 0003:00006a8c       __scrt_native_dllmain_reason 000000018001da8c     MSVCRT:utility.obj
+ 0003:00006a90       __isa_inverted             000000018001da90     MSVCRT:cpu_disp.obj
+ 0003:00006a98       __isa_available            000000018001da98     MSVCRT:cpu_disp.obj
+ 0003:00006a9c       __isa_enabled              000000018001da9c     MSVCRT:cpu_disp.obj
+ 0003:00006aa0       __memset_fast_string_threshold 000000018001daa0     MSVCRT:cpu_disp.obj
+ 0003:00006aa8       __memset_nt_threshold      000000018001daa8     MSVCRT:cpu_disp.obj
+ 0003:00006ab0       __scrt_ucrt_dll_is_in_use  000000018001dab0     MSVCRT:ucrt_stubs.obj
+ 0003:00007060       ?__type_info_root_node@@3U__type_info_node@@A 000000018001e060     MSVCRT:tncleanup.obj
+ 0003:00007070       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA 000000018001e070     MSVCRT:default_local_stdio_options.obj
+ 0003:00007078       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 000000018001e078     MSVCRT:default_local_stdio_options.obj
+ 0003:00007080       __scrt_current_native_startup_state 000000018001e080     MSVCRT:utility.obj
+ 0003:00007088       __scrt_native_startup_lock 000000018001e088     MSVCRT:utility.obj
+ 0003:000070c8       __scrt_debugger_hook_flag  000000018001e0c8     MSVCRT:utility_desktop.obj
+ 0003:000070d0       __castguard_check_failure_user_handled_fptr 000000018001e0d0     MSVCRT:guard_support.obj
+ 0003:000070d8       __avx10_version            000000018001e0d8     MSVCRT:cpu_disp.obj
+ 0003:000070dc       __favor                    000000018001e0dc     MSVCRT:cpu_disp.obj
+ 0003:000070e0       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@9 000000018001e0e0     <common>
+ 0003:000070e8       __dyn_tls_init_callback    000000018001e0e8     <common>
+
+ entry point at        0001:00011634
+
+ Static symbols
+
+ 0000:00000000       .debug$S                   0000000180000000     Caravateanu_LAB8_task2_cgxe.exp
+ 0000:00000000       _volmd                     0000000180000000     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000000       _volmd                     0000000180000000     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwmathutil:libmwmathutil.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:cpu_disp.obj
+ 0002:fffec000       __guard_ehcont_?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180000000     MSVCRT:dll_dllmain.obj
+ 0002:fffec000       __guard_fids_?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180000000     MSVCRT:dll_dllmain.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:gs_report.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:gs_report.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:gs_report.obj
+ 0002:fffec000       __guard_fids__             0000000180000000     MSVCRT:guard_support.obj
+ 0002:fffec000       __guard_fids__             0000000180000000     MSVCRT:guard_support.obj
+ 0002:fffec000       __guard_fids__guard_icall_checks_enforced 0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0002:fffec000       __guard_ehcont___scrt_is_nonwritable_in_current_image 0000000180000000     MSVCRT:utility.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:utility.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:utility.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:utility.obj
+ 0002:fffec000       __guard_fids___scrt_set_unhandled_exception_filter 0000000180000000     MSVCRT:utility_desktop.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:utility_desktop.obj
+ 0002:fffec000       __guard_fids__             0000000180000000     vcruntime:softmemtag.obj
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000010       _volmd                     0000000180000010     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000010       _volmd                     0000000180000010     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:00000020       _volmd                     0000000180000020     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000020       _volmd                     0000000180000020     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:00000030       _volmd                     0000000180000030     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000030       _volmd                     0000000180000030     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:00000040       _volmd                     0000000180000040     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000040       _volmd                     0000000180000040     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:00000050       _volmd                     0000000180000050     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000050       _volmd                     0000000180000050     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:00000060       _volmd                     0000000180000060     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000060       _volmd                     0000000180000060     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:00000070       _volmd                     0000000180000070     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000070       _volmd                     0000000180000070     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:00000080       _volmd                     0000000180000080     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000080       _volmd                     0000000180000080     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:00000090       _volmd                     0000000180000090     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:00000090       _volmd                     0000000180000090     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:000000a0       _volmd                     00000001800000a0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:000000a0       _volmd                     00000001800000a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:000000b0       _volmd                     00000001800000b0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:000000b0       _volmd                     00000001800000b0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0000:000000c0       _volmd                     00000001800000c0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:000000d0       _volmd                     00000001800000d0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0000:000000e0       _volmd                     00000001800000e0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:000000d0       localtime                  00000001800010d0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000000f0       time                       00000001800010f0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000001a0       cgxe_mdl_start             00000001800011a0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00000280       cgxe_mdl_initialize        0000000180001280 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00000360       cgxe_mdl_outputs           0000000180001360 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00000450       cgxe_mdl_update            0000000180001450 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00000460       cgxe_mdl_derivative        0000000180001460 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00000470       cgxe_mdl_enable            0000000180001470 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00000480       cgxe_mdl_disable           0000000180001480 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00000490       cgxe_mdl_terminate         0000000180001490 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000004e0       mw__internal__system__init__fcn 00000001800014e0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00000650       mw__internal__call__setup  0000000180001650 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00000da0       AWGNChannelBase_set_SNR    0000000180001da0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000010d0       AWGNChannelBase_set_SignalPower 00000001800020d0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00001920       validateattributes         0000000180002920 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00002150       AWGNChannelBase_getStandardDeviation 0000000180003150 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00002490       AWGNChannelBase_setupImpl  0000000180003490 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00002710       rng                        0000000180003710 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00002dd0       now                        0000000180003dd0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000031b0       mw__internal__call__reset  00000001800041b0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00003610       mw__internal__call__step   0000000180004610 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00004670       randn                      0000000180005670 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000049b0       genrandu                   00000001800059b0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00004a60       eml_rand_mt19937ar_stateful 0000000180005a60 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00004d70       emlrt_marshallOut          0000000180005d70 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00005800       b_emlrt_marshallOut        0000000180006800 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000058c0       cgxe_mdl_get_sim_state     00000001800068c0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00005900       emlrt_marshallIn           0000000180006900 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00005e60       b_emlrt_marshallIn         0000000180006e60 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00005ed0       c_emlrt_marshallIn         0000000180006ed0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00005f20       d_emlrt_marshallIn         0000000180006f20 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00005f90       e_emlrt_marshallIn         0000000180006f90 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00005fe0       f_emlrt_marshallIn         0000000180006fe0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006050       g_emlrt_marshallIn         0000000180007050 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000060a0       h_emlrt_marshallIn         00000001800070a0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006110       i_emlrt_marshallIn         0000000180007110 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006160       j_emlrt_marshallIn         0000000180007160 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000061d0       k_emlrt_marshallIn         00000001800071d0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000065d0       l_emlrt_marshallIn         00000001800075d0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006620       m_emlrt_marshallIn         0000000180007620 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006730       n_emlrt_marshallIn         0000000180007730 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006780       o_emlrt_marshallIn         0000000180007780 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000067d0       cgxe_mdl_set_sim_state     00000001800077d0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006840       message                    0000000180007840 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000068e0       getString                  00000001800078e0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006950       error                      0000000180007950 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000069e0       b_message                  00000001800079e0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006a50       p_emlrt_marshallIn         0000000180007a50 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006ac0       q_emlrt_marshallIn         0000000180007ac0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006b40       r_emlrt_marshallIn         0000000180007b40 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006c00       s_emlrt_marshallIn         0000000180007c00 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006cc0       t_emlrt_marshallIn         0000000180007cc0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006d30       u_emlrt_marshallIn         0000000180007d30 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006df0       v_emlrt_marshallIn         0000000180007df0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00006e70       eml_rand_shr3cong          0000000180007e70 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007370       genrand_uint32_vector      0000000180008370 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007620       b_genrandu                 0000000180008620 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007960       init_simulink_io_address   0000000180008960 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:000079d0       mdlOutputs_umDujtUCId2BRhH0lXm9OG 00000001800089d0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007a10       mdlInitialize_umDujtUCId2BRhH0lXm9OG 0000000180008a10 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007a40       mdlUpdate_umDujtUCId2BRhH0lXm9OG 0000000180008a40 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007a80       mdlDerivatives_umDujtUCId2BRhH0lXm9OG 0000000180008a80 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007ab0       getSimState_umDujtUCId2BRhH0lXm9OG 0000000180008ab0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007af0       setSimState_umDujtUCId2BRhH0lXm9OG 0000000180008af0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007b30       mdlTerminate_umDujtUCId2BRhH0lXm9OG 0000000180008b30 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007b70       mdlEnable_umDujtUCId2BRhH0lXm9OG 0000000180008b70 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007ba0       mdlDisable_umDujtUCId2BRhH0lXm9OG 0000000180008ba0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007bd0       mdlStart_umDujtUCId2BRhH0lXm9OG 0000000180008bd0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00007ce0       mdlProcessParameters_umDujtUCId2BRhH0lXm9OG 0000000180008ce0 f   m_umDujtUCId2BRhH0lXm9OG.obj
+ 0001:00009e08       $LN147                     000000018000ae08     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ac74       $LN22                      000000018000bc74     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000b374       $LN26                      000000018000c374     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000ba54       $LN24                      000000018000ca54     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000c78c       $LN30                      000000018000d78c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f170       mdlStart                   0000000180010170 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f1b0       mdlInitializeConditions    00000001800101b0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f1e0       mdlUpdate                  00000001800101e0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f210       mdlOutputs                 0000000180010210 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f240       mdlTerminate               0000000180010240 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f270       mdlInitializeSizes         0000000180010270 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f280       mdlInitializeSampleTimes   0000000180010280 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f290       cgxe_get_supported_modules 0000000180010290 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f360       cgxe_process_get_checksums 0000000180010360 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f700       cgxe_mex_unlock_call       0000000180010700 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f740       cgxe_unpack_simstruct      0000000180010740 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f7e0       cgxe_get_sim_state         00000001800107e0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f850       cgxe_set_sim_state         0000000180010850 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f8d0       cgxe_get_BuildInfoUpdate   00000001800108d0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000f9a0       cgxe_get_fallback_info     00000001800109a0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000fa70       ProcessMexSfunctionCmdLineCall 0000000180010a70 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000fcb0       mdlZeroCrossings           0000000180010cb0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000fd00       mdlGetTimeOfNextVarHit     0000000180010d00 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000fd50       _RegNumInputPortsCB        0000000180010d50 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000fdd0       _RegNumOutputPortsCB       0000000180010dd0 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:0000fe50       _CreateSimStruct           0000000180010e50 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:00010080       _ProcessMexSfunctionCmdLineCall 0000000180011080 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:00010a10       ReportIndexOutOfBoundsError 0000000180011a10 f   Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0001:00011164       capture_current_context    0000000180012164 f   MSVCRT:gs_report.obj
+ 0001:000111d4       capture_previous_context   00000001800121d4 f   MSVCRT:gs_report.obj
+ 0001:000112d0       $$000000                   00000001800122d0     MSVCRT:amdsecgs.obj
+ 0001:00011300       ?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180012300 f   MSVCRT:dll_dllmain.obj
+ 0001:00011350       ?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 0000000180012350 f   MSVCRT:dll_dllmain.obj
+ 0001:00011468       ?dllmain_crt_process_detach@@YAH_N@Z 0000000180012468 f   MSVCRT:dll_dllmain.obj
+ 0001:000114e8       ?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 00000001800124e8 f   MSVCRT:dll_dllmain.obj
+ 0001:00011610       ?dllmain_raw@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180012610 f   MSVCRT:dll_dllmain.obj
+ 0001:00011674       __get_entropy              0000000180012674 f   MSVCRT:gs_support.obj
+ 0001:00011804       ?find_pe_section@@YAPEAU_IMAGE_SECTION_HEADER@@QEAE_K@Z 0000000180012804 f   MSVCRT:utility.obj
+ 0001:00011858       ?is_potentially_valid_image_base@@YA_NQEAX@Z 0000000180012858 f   MSVCRT:utility.obj
+ 0001:00011f84       __castguard_check_failure_os_handled_wrapper 0000000180012f84 f   MSVCRT:guard_support.obj
+ 0001:00011fd4       __castguard_check_failure_user_handled_wrapper 0000000180012fd4 f   MSVCRT:guard_support.obj
+ 0001:00011ff0       __castguard_compat_check   0000000180012ff0 f   MSVCRT:guard_support.obj
+ 0001:0001212c       __castguard_slow_path_compat_check 000000018001312c f   MSVCRT:guard_support.obj
+ 0001:00012570       $$000000                   0000000180013570     MSVCRT:guard_dispatch.obj
+ 0001:00012590       $$000000                   0000000180013590     MSVCRT:guard_xfg_dispatch.obj
+ 0001:000125a6       ?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 00000001800135a6 f   MSVCRT:dll_dllmain.obj
+ 0001:000125bd       ?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 00000001800135bd f   MSVCRT:dll_dllmain.obj
+ 0001:000125d6       ?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 00000001800135d6 f   MSVCRT:dll_dllmain.obj
+ 0001:000125ea       ?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 00000001800135ea f   MSVCRT:dll_dllmain.obj
+ 0001:00012620       __scrt_is_nonwritable_in_current_image$filt$0 0000000180013620 f   MSVCRT:utility.obj
+ 0002:00000440       ?iv@?1??mw__internal__call__setup@@9@9 0000000180014440     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000448       ?iv1@?1??mw__internal__call__setup@@9@9 0000000180014448     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000450       ?iv2@?1??mw__internal__call__setup@@9@9 0000000180014450     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000458       ?iv3@?1??mw__internal__call__setup@@9@9 0000000180014458     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000460       ?iv4@?1??mw__internal__call__setup@@9@9 0000000180014460     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000468       ?iv@?1??AWGNChannelBase_set_SNR@@9@9 0000000180014468     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000470       ?iv1@?1??AWGNChannelBase_set_SNR@@9@9 0000000180014470     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000478       ?iv2@?1??AWGNChannelBase_set_SNR@@9@9 0000000180014478     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000480       ?iv@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180014480     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000488       ?iv1@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180014488     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000490       ?iv2@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180014490     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000498       ?iv3@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180014498     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004a0       ?iv4@?1??AWGNChannelBase_set_SignalPower@@9@9 00000001800144a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004a8       ?iv5@?1??AWGNChannelBase_set_SignalPower@@9@9 00000001800144a8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004b0       ?iv6@?1??AWGNChannelBase_set_SignalPower@@9@9 00000001800144b0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004b8       ?iv7@?1??AWGNChannelBase_set_SignalPower@@9@9 00000001800144b8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004c0       ?iv8@?1??AWGNChannelBase_set_SignalPower@@9@9 00000001800144c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004c8       ?iv@?1??validateattributes@@9@9 00000001800144c8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004d0       ?iv1@?1??validateattributes@@9@9 00000001800144d0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004d8       ?iv2@?1??validateattributes@@9@9 00000001800144d8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004e0       ?iv3@?1??validateattributes@@9@9 00000001800144e0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004e8       ?iv4@?1??validateattributes@@9@9 00000001800144e8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004f0       ?iv5@?1??validateattributes@@9@9 00000001800144f0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000004f8       ?iv6@?1??validateattributes@@9@9 00000001800144f8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000500       ?iv7@?1??validateattributes@@9@9 0000000180014500     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000508       ?iv8@?1??validateattributes@@9@9 0000000180014508     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000510       ?iv@?1??AWGNChannelBase_getStandardDeviation@@9@9 0000000180014510     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000518       ?iv1@?1??AWGNChannelBase_getStandardDeviation@@9@9 0000000180014518     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000520       ?iv2@?1??AWGNChannelBase_getStandardDeviation@@9@9 0000000180014520     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000528       ?iv@?1??AWGNChannelBase_setupImpl@@9@9 0000000180014528     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000530       ?iv1@?1??AWGNChannelBase_setupImpl@@9@9 0000000180014530     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000538       ?iv@?1??rng@@9@9           0000000180014538     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000540       ?iv1@?1??rng@@9@9          0000000180014540     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000548       ?iv@?1??mw__internal__call__reset@@9@9 0000000180014548     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000550       ?iv1@?1??mw__internal__call__reset@@9@9 0000000180014550     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000558       ?iv2@?1??mw__internal__call__reset@@9@9 0000000180014558     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000560       ?iv@?1??mw__internal__call__step@@9@9 0000000180014560     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000568       ?iv1@?1??mw__internal__call__step@@9@9 0000000180014568     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000570       ?iv10@?1??mw__internal__call__step@@9@9 0000000180014570     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000578       ?iv2@?1??mw__internal__call__step@@9@9 0000000180014578     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000580       ?iv3@?1??mw__internal__call__step@@9@9 0000000180014580     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000588       ?iv4@?1??mw__internal__call__step@@9@9 0000000180014588     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000590       ?iv5@?1??mw__internal__call__step@@9@9 0000000180014590     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000598       ?iv6@?1??mw__internal__call__step@@9@9 0000000180014598     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005a0       ?iv7@?1??mw__internal__call__step@@9@9 00000001800145a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005a8       ?iv8@?1??mw__internal__call__step@@9@9 00000001800145a8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005b0       ?iv9@?1??mw__internal__call__step@@9@9 00000001800145b0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005b8       ?iv2@?1??emlrt_marshallOut@@9@9 00000001800145b8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005c0       ?iv@?1??emlrt_marshallOut@@9@9 00000001800145c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005c4       ?iv@?1??b_emlrt_marshallOut@@9@9 00000001800145c4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005c8       ?dims@?1??k_emlrt_marshallIn@@9@9 00000001800145c8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005cc       ?dims@?1??m_emlrt_marshallIn@@9@9 00000001800145cc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005d0       ?dims@?1??p_emlrt_marshallIn@@9@9 00000001800145d0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005d4       ?dims@?1??q_emlrt_marshallIn@@9@9 00000001800145d4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005d8       ?dims@?1??r_emlrt_marshallIn@@9@9 00000001800145d8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005dc       ?dims@?1??s_emlrt_marshallIn@@9@9 00000001800145dc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005e0       ?dims@?1??t_emlrt_marshallIn@@9@9 00000001800145e0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005e4       ?dims@?1??v_emlrt_marshallIn@@9@9 00000001800145e4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005e8       ?dims@?1??u_emlrt_marshallIn@@9@9 00000001800145e8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005f0       ?iv@?1??b_genrandu@@9@9    00000001800145f0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000005f8       ?iv1@?1??b_genrandu@@9@9   00000001800145f8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000007c8       GS_ExceptionPointers       00000001800147c8     MSVCRT:gs_report.obj
+ 0002:00000e98       $unwind$cgxe_Caravateanu_LAB8_task2_method_dispatcher 0000000180014e98     Caravateanu_LAB8_task2_cgxe.obj
+ 0002:00000ea0       $unwind$localtime          0000000180014ea0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000ea8       $unwind$time               0000000180014ea8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000eb0       $unwind$method_dispatcher_umDujtUCId2BRhH0lXm9OG 0000000180014eb0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000eb8       $unwind$cgxe_mdl_start     0000000180014eb8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000ec0       $unwind$cgxe_mdl_initialize 0000000180014ec0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000ec8       $unwind$cgxe_mdl_outputs   0000000180014ec8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000ed0       $unwind$cgxe_mdl_terminate 0000000180014ed0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000ed8       $unwind$mw__internal__system__init__fcn 0000000180014ed8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000ee0       $unwind$mw__internal__call__setup 0000000180014ee0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000ef4       $unwind$AWGNChannelBase_set_SNR 0000000180014ef4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f04       $unwind$AWGNChannelBase_set_SignalPower 0000000180014f04     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f14       $unwind$validateattributes 0000000180014f14     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f24       $unwind$AWGNChannelBase_getStandardDeviation 0000000180014f24     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f34       $unwind$AWGNChannelBase_setupImpl 0000000180014f34     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f44       $unwind$rng                0000000180014f44     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f54       $unwind$now                0000000180014f54     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f68       $unwind$mw__internal__call__reset 0000000180014f68     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f78       $unwind$mw__internal__call__step 0000000180014f78     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f8c       $unwind$randn              0000000180014f8c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f94       $unwind$genrandu           0000000180014f94     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000f9c       $unwind$eml_rand_mt19937ar_stateful 0000000180014f9c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000fa4       $unwind$emlrt_marshallOut  0000000180014fa4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000fb4       $unwind$b_emlrt_marshallOut 0000000180014fb4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000fbc       $unwind$cgxe_mdl_get_sim_state 0000000180014fbc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000fc4       $unwind$emlrt_marshallIn   0000000180014fc4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000fcc       $unwind$b_emlrt_marshallIn 0000000180014fcc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000fd4       $unwind$c_emlrt_marshallIn 0000000180014fd4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000fdc       $unwind$d_emlrt_marshallIn 0000000180014fdc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000fe4       $unwind$e_emlrt_marshallIn 0000000180014fe4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000fec       $unwind$f_emlrt_marshallIn 0000000180014fec     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000ff4       $unwind$g_emlrt_marshallIn 0000000180014ff4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00000ffc       $unwind$h_emlrt_marshallIn 0000000180014ffc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001004       $unwind$i_emlrt_marshallIn 0000000180015004     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000100c       $unwind$j_emlrt_marshallIn 000000018001500c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001014       $unwind$k_emlrt_marshallIn 0000000180015014     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000101c       $unwind$l_emlrt_marshallIn 000000018001501c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001024       $unwind$m_emlrt_marshallIn 0000000180015024     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000102c       $unwind$n_emlrt_marshallIn 000000018001502c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001034       $unwind$o_emlrt_marshallIn 0000000180015034     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000103c       $unwind$cgxe_mdl_set_sim_state 000000018001503c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001044       $unwind$message            0000000180015044     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000104c       $unwind$getString          000000018001504c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001054       $unwind$error              0000000180015054     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000105c       $unwind$b_message          000000018001505c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001064       $unwind$p_emlrt_marshallIn 0000000180015064     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000106c       $unwind$q_emlrt_marshallIn 000000018001506c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001074       $unwind$r_emlrt_marshallIn 0000000180015074     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000107c       $unwind$s_emlrt_marshallIn 000000018001507c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001084       $unwind$t_emlrt_marshallIn 0000000180015084     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000108c       $unwind$u_emlrt_marshallIn 000000018001508c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001094       $unwind$v_emlrt_marshallIn 0000000180015094     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000109c       $unwind$eml_rand_shr3cong  000000018001509c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010a4       $unwind$genrand_uint32_vector 00000001800150a4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010ac       $unwind$b_genrandu         00000001800150ac     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010bc       $unwind$init_simulink_io_address 00000001800150bc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010c4       $unwind$mdlOutputs_umDujtUCId2BRhH0lXm9OG 00000001800150c4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010cc       $unwind$mdlInitialize_umDujtUCId2BRhH0lXm9OG 00000001800150cc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010d4       $unwind$mdlUpdate_umDujtUCId2BRhH0lXm9OG 00000001800150d4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010dc       $unwind$mdlDerivatives_umDujtUCId2BRhH0lXm9OG 00000001800150dc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010e4       $unwind$getSimState_umDujtUCId2BRhH0lXm9OG 00000001800150e4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010ec       $unwind$setSimState_umDujtUCId2BRhH0lXm9OG 00000001800150ec     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010f4       $unwind$mdlTerminate_umDujtUCId2BRhH0lXm9OG 00000001800150f4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:000010fc       $unwind$mdlEnable_umDujtUCId2BRhH0lXm9OG 00000001800150fc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001104       $unwind$mdlDisable_umDujtUCId2BRhH0lXm9OG 0000000180015104     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000110c       $unwind$mdlStart_umDujtUCId2BRhH0lXm9OG 000000018001510c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001114       $unwind$cgxe_umDujtUCId2BRhH0lXm9OG_BuildInfoUpdate 0000000180015114     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:0000111c       $unwind$cgxe_umDujtUCId2BRhH0lXm9OG_fallback_info 000000018001511c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0002:00001124       $unwind$_vsnprintf_l       0000000180015124     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000112c       $unwind$_vsprintf_l        000000018001512c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001134       $unwind$sprintf            0000000180015134     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000113c       $unwind$mexFunction        000000018001513c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000114c       $unwind$_ssSetInputPortDirectFeedThroughFcn 000000018001514c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000115c       $unwind$_ssSetRWorkValueFcn 000000018001515c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001164       $unwind$_ssGetRWorkValueFcn 0000000180015164     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000116c       $unwind$_ssSetIWorkValueFcn 000000018001516c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001174       $unwind$_ssGetIWorkValueFcn 0000000180015174     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000117c       $unwind$_ssSetPWorkValueFcn 000000018001517c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001184       $unwind$_ssGetPWorkValueFcn 0000000180015184     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000118c       $unwind$_ssGetInputPortSignalFcn 000000018001518c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000119c       $unwind$_ssGetInputPortBufferDstPortFcn 000000018001519c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011a4       $unwind$_ssGetInputPortSignalPtrsFcn 00000001800151a4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011b4       $unwind$ssGetParameterTuningCompliance 00000001800151b4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011bc       $unwind$_ssReadInputStringFcn 00000001800151bc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011c4       $unwind$ssGetDTypeIdFromMxArray 00000001800151c4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011cc       $unwind$ssWriteRTWMx2dMatParam 00000001800151cc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011d4       $unwind$ssWriteRTWMxVectParam 00000001800151d4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011dc       $unwind$ssWriteRTWParameters 00000001800151dc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011e4       $unwind$ssWriteRTWParamSettings 00000001800151e4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011ec       $unwind$ssWriteRTWStr      00000001800151ec     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000011f4       $unwind$ssWriteRTWWorkVect 00000001800151f4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001208       $unwind$ssWarning          0000000180015208     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000121c       $unwind$ssGetRootSS        000000018001521c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001224       $unwind$ssGetParentSS      0000000180015224     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000122c       $unwind$ssWriteRTWNameValuePair 000000018001522c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001234       $unwind$_ssSetInputPortMatrixDimensions 0000000180015234     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001240       $unwind$_ssSetOutputPortMatrixDimensions 0000000180015240     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000124c       $unwind$_ssSetInputPortVectorDimension 000000018001524c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001258       $unwind$_ssSetOutputPortVectorDimension 0000000180015258     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001264       $unwind$ssIsRunTimeParamTunable 0000000180015264     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000126c       $unwind$ssGetSFuncBlockHandle 000000018001526c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001274       $unwind$_ssGetCallSystemNumFcnCallDestinations 0000000180015274     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000127c       $unwind$_ssGetCurrentInputPortWidth 000000018001527c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001284       $unwind$_ssGetCurrentOutputPortWidth 0000000180015284     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000128c       $unwind$ssGetIsZeroCrossControlDisabled 000000018001528c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001294       $unwind$ssSetIsInputPortUsedForContZcSignal 0000000180015294     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000129c       $unwind$ssSetZcSignalIsZcElementDisc 000000018001529c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012ac       $unwind$ssSetZcSignalName  00000001800152ac     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012b4       $unwind$ssSetZcSignalWidth 00000001800152b4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012bc       $unwind$ssSetZcSignalZcEventType 00000001800152bc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012c4       $unwind$ssSetZcSignalType  00000001800152c4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012cc       $unwind$ssSetZcSignalZcTol 00000001800152cc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012d4       $unwind$ssSetZcSignalNeedsEventNotification 00000001800152d4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012dc       $unwind$ssCreateAndAddZcSignalInfo 00000001800152dc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012e4       $unwind$ssCloneAndAddZcSignalInfo 00000001800152e4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012ec       $unwind$ssGetNumZcSignals  00000001800152ec     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012f4       $unwind$ssGetZcSignalVector 00000001800152f4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000012fc       $unwind$ssGetZcSignalName  00000001800152fc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001304       $unwind$ssGetZcSignalWidth 0000000180015304     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000130c       $unwind$ssGetZcSignalZcEventType 000000018001530c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001314       $unwind$ssGetZcSignalZcEvents 0000000180015314     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000131c       $unwind$ssGetZcSignalType  000000018001531c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001324       $unwind$ssGetZcSignalZcTol 0000000180015324     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000132c       $unwind$ssGetZcSignalNeedsEventNotification 000000018001532c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001334       $unwind$ssGetZcSignalIsZcElementDisc 0000000180015334     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001344       $unwind$ssGetIsInputPortElementContinuous 0000000180015344     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001354       $unwind$_ssGetAbsTol       0000000180015354     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000135c       $unwind$_ssSetInputPortReusableFcn 000000018001535c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001364       $unwind$_ssSetOutputPortReusableFcn 0000000180015364     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000136c       $unwind$_ssSetSymbolicDimsSupport 000000018001536c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001374       $unwind$_ssRegisterSymbolicDimsExpr 0000000180015374     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000137c       $unwind$_ssRegisterSymbolicDimsMATLABExpr 000000018001537c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001384       $unwind$_ssRegisterSymbolicDims 0000000180015384     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000138c       $unwind$_ssRegisterSymbolicDimsString 000000018001538c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001394       $unwind$_ssRegisterSymbolicDimsIntValue 0000000180015394     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000139c       $unwind$_ssRegisterSymbolicEqualRelation 000000018001539c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013a4       $unwind$_ssRegisterSymbolicEqualValue 00000001800153a4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013ac       $unwind$_ssAmendLeadingSymbolicDims 00000001800153ac     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013b4       $unwind$_ssAmendTrailingSymbolicDims 00000001800153b4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013bc       $unwind$_ssRegisterSymbolicDimsPlus 00000001800153bc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013c4       $unwind$_ssRegisterSymbolicDimsMinus 00000001800153c4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013cc       $unwind$_ssRegisterSymbolicDimsMultiply 00000001800153cc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013d4       $unwind$_ssRegisterSymbolicDimsDivide 00000001800153d4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013dc       $unwind$_ssGetNumSymbolicDims 00000001800153dc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013e4       $unwind$_ssGetSymbolicDim  00000001800153e4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013ec       $unwind$_ssSetInputPortSymbolicDimsId 00000001800153ec     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013f4       $unwind$_ssGetCompInputPortSymbolicDimsId 00000001800153f4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000013fc       $unwind$_ssSetCompInputPortSymbolicDimsId 00000001800153fc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001404       $unwind$_ssSetOutputPortSymbolicDimsId 0000000180015404     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000140c       $unwind$_ssGetCompOutputPortSymbolicDimsId 000000018001540c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001414       $unwind$_ssSetCompOutputPortSymbolicDimsId 0000000180015414     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000141c       $unwind$_ssGetDWorkSymbolicDimsId 000000018001541c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001424       $unwind$_ssSetDWorkSymbolicDimsId 0000000180015424     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000142c       $unwind$_ssGetCompDWorkSymbolicDimsId 000000018001542c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001434       $unwind$_ssSetCompDWorkSymbolicDimsId 0000000180015434     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000143c       $unwind$_ssCreateSLCGStringBuffer 000000018001543c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001444       $unwind$_ssAddToSLCGStringBuffer 0000000180015444     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000144c       $unwind$_ssGetPointerContainedData 000000018001544c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001454       $unwind$_ssGetPointerContainedDataWidth 0000000180015454     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000145c       $unwind$_ssRegisterDynamicArrayDataTypeFcn 000000018001545c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001464       $unwind$_ssGetDynamicArrayContainedDataCurrentWidthFcn 0000000180015464     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000146c       $unwind$_ssGetDynamicArrayContainedDataFcn 000000018001546c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001474       $unwind$_ssGetInputPortDynamicArrayDataFcn 0000000180015474     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000147c       $unwind$_ssGetOutputPortDynamicArrayDataFcn 000000018001547c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001484       $unwind$_ssGetInputPortDynamicArrayContainedDataFcn 0000000180015484     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000148c       $unwind$_ssGetOutputPortDynamicArrayContainedDataFcn 000000018001548c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001494       $unwind$_ssGetDynamicArrayDWorkContainedDataFcn 0000000180015494     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000149c       $unwind$mdlStart           000000018001549c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014a4       $unwind$mdlInitializeConditions 00000001800154a4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014ac       $unwind$mdlUpdate          00000001800154ac     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014b4       $unwind$mdlOutputs         00000001800154b4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014bc       $unwind$mdlTerminate       00000001800154bc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014c4       $unwind$cgxe_get_supported_modules 00000001800154c4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014cc       $unwind$cgxe_process_get_checksums 00000001800154cc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014dc       $unwind$cgxe_mex_unlock_call 00000001800154dc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014e4       $unwind$cgxe_unpack_simstruct 00000001800154e4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014ec       $unwind$cgxe_get_sim_state 00000001800154ec     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014f4       $unwind$cgxe_set_sim_state 00000001800154f4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:000014fc       $unwind$cgxe_get_BuildInfoUpdate 00000001800154fc     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000150c       $unwind$cgxe_get_fallback_info 000000018001550c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000151c       $unwind$ProcessMexSfunctionCmdLineCall 000000018001551c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000152c       $unwind$_RegNumInputPortsCB 000000018001552c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001534       $unwind$_RegNumOutputPortsCB 0000000180015534     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:0000153c       $unwind$_CreateSimStruct   000000018001553c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001544       $unwind$_ProcessMexSfunctionCmdLineCall 0000000180015544     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001554       $unwind$ReportIndexOutOfBoundsError 0000000180015554     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0002:00001564       $unwind$__report_securityfailure 0000000180015564     MSVCRT:gs_report.obj
+ 0002:0000156c       $unwind$__report_securityfailureEx 000000018001556c     MSVCRT:gs_report.obj
+ 0002:00001574       $unwind$__report_rangecheckfailure 0000000180015574     MSVCRT:gs_report.obj
+ 0002:0000157c       $unwind$__report_gsfailure 000000018001557c     MSVCRT:gs_report.obj
+ 0002:00001584       $unwind$capture_current_context 0000000180015584     MSVCRT:gs_report.obj
+ 0002:00001590       $unwind$capture_previous_context 0000000180015590     MSVCRT:gs_report.obj
+ 0002:0000159c       $unwind$__raise_securityfailure 000000018001559c     MSVCRT:gs_report.obj
+ 0002:000015a4       $unwind$__GSHandlerCheckCommon 00000001800155a4     MSVCRT:gshandler.obj
+ 0002:000015ac       $unwind$__GSHandlerCheck   00000001800155ac     MSVCRT:gshandler.obj
+ 0002:000015b8       $xdatasym                  00000001800155b8     MSVCRT:amdsecgs.obj
+ 0002:000015bc       $unwind$?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 00000001800155bc     MSVCRT:dll_dllmain.obj
+ 0002:000015f8       $unwind$?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 00000001800155f8     MSVCRT:dll_dllmain.obj
+ 0002:00001600       $unwind$?dllmain_crt_process_detach@@YAH_N@Z 0000000180015600     MSVCRT:dll_dllmain.obj
+ 0002:00001654       $unwind$?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 0000000180015654     MSVCRT:dll_dllmain.obj
+ 0002:0000165c       $unwind$?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018001565c     MSVCRT:dll_dllmain.obj
+ 0002:00001664       $unwind$?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180015664     MSVCRT:dll_dllmain.obj
+ 0002:0000166c       $unwind$?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018001566c     MSVCRT:dll_dllmain.obj
+ 0002:00001694       $unwind$?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 0000000180015694     MSVCRT:dll_dllmain.obj
+ 0002:0000169c       $unwind$_DllMainCRTStartup 000000018001569c     MSVCRT:dll_dllmain.obj
+ 0002:000016ac       $unwind$__security_init_cookie 00000001800156ac     MSVCRT:gs_support.obj
+ 0002:000016b8       $unwind$__get_entropy      00000001800156b8     MSVCRT:gs_support.obj
+ 0002:000016c0       $unwind$DllMain            00000001800156c0     MSVCRT:dll_dllmain_stub.obj
+ 0002:000016c8       $unwind$__scrt_initialize_default_local_stdio_options 00000001800156c8     MSVCRT:default_local_stdio_options.obj
+ 0002:000016d0       $unwind$atexit             00000001800156d0     MSVCRT:utility.obj
+ 0002:000016d8       $unwind$_onexit            00000001800156d8     MSVCRT:utility.obj
+ 0002:000016e0       $unwind$__scrt_is_nonwritable_in_current_image 00000001800156e0     MSVCRT:utility.obj
+ 0002:00001700       $unwind$__scrt_is_nonwritable_in_current_image$filt$0 0000000180015700     MSVCRT:utility.obj
+ 0002:00001708       $unwind$__scrt_acquire_startup_lock 0000000180015708     MSVCRT:utility.obj
+ 0002:00001710       $unwind$__scrt_release_startup_lock 0000000180015710     MSVCRT:utility.obj
+ 0002:00001718       $unwind$__scrt_initialize_crt 0000000180015718     MSVCRT:utility.obj
+ 0002:00001720       $unwind$__scrt_uninitialize_crt 0000000180015720     MSVCRT:utility.obj
+ 0002:00001728       $unwind$__scrt_initialize_onexit_tables 0000000180015728     MSVCRT:utility.obj
+ 0002:00001730       $unwind$__scrt_dllmain_exception_filter 0000000180015730     MSVCRT:utility.obj
+ 0002:00001744       $unwind$__scrt_dllmain_before_initialize_c 0000000180015744     MSVCRT:utility.obj
+ 0002:0000174c       $unwind$__scrt_dllmain_after_initialize_c 000000018001574c     MSVCRT:utility.obj
+ 0002:00001754       $unwind$__scrt_dllmain_uninitialize_c 0000000180015754     MSVCRT:utility.obj
+ 0002:0000175c       $unwind$__scrt_dllmain_uninitialize_critical 000000018001575c     MSVCRT:utility.obj
+ 0002:00001764       $unwind$__scrt_dllmain_crt_thread_attach 0000000180015764     MSVCRT:utility.obj
+ 0002:0000176c       $unwind$__scrt_dllmain_crt_thread_detach 000000018001576c     MSVCRT:utility.obj
+ 0002:00001774       $unwind$?configure_argv@__scrt_narrow_argv_policy@@SAHXZ 0000000180015774     MSVCRT:utility.obj
+ 0002:0000177c       $unwind$__scrt_get_show_window_mode 000000018001577c     MSVCRT:utility_desktop.obj
+ 0002:00001784       $unwind$__scrt_is_managed_app 0000000180015784     MSVCRT:utility_desktop.obj
+ 0002:0000178c       $unwind$__scrt_fastfail    000000018001578c     MSVCRT:utility_desktop.obj
+ 0002:0000179c       $unwind$__scrt_unhandled_exception_filter 000000018001579c     MSVCRT:utility_desktop.obj
+ 0002:000017a8       $unwind$_RTC_Initialize    00000001800157a8     MSVCRT:initsect.obj
+ 0002:000017b4       $unwind$_RTC_Terminate     00000001800157b4     MSVCRT:initsect.obj
+ 0002:000017c0       $unwind$__castguard_check_failure_os_handled_wrapper 00000001800157c0     MSVCRT:guard_support.obj
+ 0002:000017c8       $unwind$__castguard_check_failure_user_handled_wrapper 00000001800157c8     MSVCRT:guard_support.obj
+ 0002:000017d0       $unwind$__castguard_check_failure_os_handled 00000001800157d0     MSVCRT:guard_support.obj
+ 0002:000017d8       $unwind$__castguard_check_failure_user_handled 00000001800157d8     MSVCRT:guard_support.obj
+ 0002:000017e0       $unwind$__castguard_slow_path_check_os_handled 00000001800157e0     MSVCRT:guard_support.obj
+ 0002:000017e8       $unwind$__castguard_slow_path_check_user_handled 00000001800157e8     MSVCRT:guard_support.obj
+ 0002:000017f0       $unwind$__isa_available_init 00000001800157f0     MSVCRT:cpu_disp.obj
+ 0002:00001808       $xdatasym                  0000000180015808     MSVCRT:guard_dispatch.obj
+ 0002:00001810       $xdatasym                  0000000180015810     MSVCRT:guard_xfg_dispatch.obj
+ 0002:00001820       .edata                     0000000180015820     Caravateanu_LAB8_task2_cgxe.exp
+ 0002:00001848       rgpv                       0000000180015848     Caravateanu_LAB8_task2_cgxe.exp
+ 0002:00001850       rgszName                   0000000180015850     Caravateanu_LAB8_task2_cgxe.exp
+ 0002:00001858       rgwOrd                     0000000180015858     Caravateanu_LAB8_task2_cgxe.exp
+ 0002:0000185c       szName                     000000018001585c     Caravateanu_LAB8_task2_cgxe.exp
+ 0002:0000187f       $N00001                    000000018001587f     Caravateanu_LAB8_task2_cgxe.exp
+ 0002:0000188b       $N00002                    000000018001588b     Caravateanu_LAB8_task2_cgxe.exp
+ 0002:00001f00       .idata$6                   0000000180015f00     libmx:libmx.dll
+ 0002:00001f64       .idata$6                   0000000180015f64     libmex:libmex.dll
+ 0002:00002044       .idata$6                   0000000180016044     libmwmathutil:libmwmathutil.dll
+ 0002:0000224c       .idata$6                   000000018001624c     libemlrt:libemlrt.dll
+ 0002:00002322       .idata$6                   0000000180016322     libmwcgxert:libmwcgxert.dll
+ 0002:000024be       .idata$6                   00000001800164be     kernel32:KERNEL32.dll
+ 0002:0000254c       .idata$6                   000000018001654c     vcruntime:VCRUNTIME140.dll
+ 0002:000026b4       .idata$6                   00000001800166b4     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000026d4       .idata$6                   00000001800166d4     ucrt:api-ms-win-crt-time-l1-1-0.dll
+ 0002:000026f4       .idata$6                   00000001800166f4     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00002716       .idata$6                   0000000180016716     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00002736       .idata$6                   0000000180016736     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0003:00000000       $SG18763                   0000000180017000     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:0000000c       $SG20068                   000000018001700c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000010       $SG18764                   0000000180017010     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000060       $SG18766                   0000000180017060     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000070       $SG18767                   0000000180017070     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000000c4       $SG18769                   00000001800170c4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000000d0       $SG18770                   00000001800170d0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000124       $SG18772                   0000000180017124     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000130       $SG18773                   0000000180017130     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000190       $SG18775                   0000000180017190     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000001a0       $SG18776                   00000001800171a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000200       $SG18778                   0000000180017200     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000210       $SG18779                   0000000180017210     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000270       $SG18793                   0000000180017270     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000280       $SG18794                   0000000180017280     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000002d8       $SG18796                   00000001800172d8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000002f0       $SG18797                   00000001800172f0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000340       $SG18799                   0000000180017340     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000350       $SG18800                   0000000180017350     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000003a8       $SG18802                   00000001800173a8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000003b4       $SG20285                   00000001800173b4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000003c0       $SG18803                   00000001800173c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000410       $SG18805                   0000000180017410     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000420       $SG18806                   0000000180017420     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000470       $SG18808                   0000000180017470     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000480       $SG18809                   0000000180017480     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000004d0       $SG18811                   00000001800174d0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000004e0       $SG18812                   00000001800174e0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000538       $SG18814                   0000000180017538     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000550       $SG18815                   0000000180017550     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000005a4       $SG18817                   00000001800175a4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000005b0       $SG18818                   00000001800175b0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000005f4       $SG18820                   00000001800175f4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000600       $SG18821                   0000000180017600     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000644       $SG18823                   0000000180017644     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000650       $SG18824                   0000000180017650     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000694       $SG18826                   0000000180017694     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000006a0       $SG18827                   00000001800176a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000006e8       $SG18829                   00000001800176e8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000006f4       $SG18925                   00000001800176f4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000700       $SG18830                   0000000180017700     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000758       $SG18832                   0000000180017758     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000764       $SG18964                   0000000180017764     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000770       $SG18833                   0000000180017770     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000007c8       $SG18835                   00000001800177c8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000007d4       $SG20061                   00000001800177d4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000007e0       $SG18836                   00000001800177e0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000838       $SG18838                   0000000180017838     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000844       $SG20239                   0000000180017844     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000850       $SG18839                   0000000180017850     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000008a8       $SG18853                   00000001800178a8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000008b4       $SG18919                   00000001800178b4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000008c0       $SG18854                   00000001800178c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000910       $SG18856                   0000000180017910     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000920       $SG18857                   0000000180017920     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000978       $SG18859                   0000000180017978     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000990       $SG18860                   0000000180017990     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000009e8       $SG18862                   00000001800179e8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000009f4       $SG18937                   00000001800179f4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000a00       $SG18863                   0000000180017a00     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000a50       $SG18865                   0000000180017a50     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000a60       $SG18866                   0000000180017a60     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000aa8       $SG18868                   0000000180017aa8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000ab0       $SG18869                   0000000180017ab0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000af8       $SG18871                   0000000180017af8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000b10       $SG18872                   0000000180017b10     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000b68       $SG18874                   0000000180017b68     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000b80       $SG18875                   0000000180017b80     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000bd8       $SG18877                   0000000180017bd8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000bf0       $SG18878                   0000000180017bf0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000c48       $SG18880                   0000000180017c48     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000c60       $SG18881                   0000000180017c60     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000cb8       $SG18883                   0000000180017cb8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000ce0       $SG18884                   0000000180017ce0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000d48       $SG18886                   0000000180017d48     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000d60       $SG18887                   0000000180017d60     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000dc0       $SG18889                   0000000180017dc0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000de0       $SG18890                   0000000180017de0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000e40       $SG18892                   0000000180017e40     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000e60       $SG18893                   0000000180017e60     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000ec0       $SG18895                   0000000180017ec0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000ee0       $SG18896                   0000000180017ee0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000f40       $SG18898                   0000000180017f40     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000f50       $SG18899                   0000000180017f50     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000fb0       $SG18901                   0000000180017fb0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00000fd0       $SG18902                   0000000180017fd0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001030       $SG18904                   0000000180018030     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001040       $SG18905                   0000000180018040     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000010a0       $SG18907                   00000001800180a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000010b0       $SG18908                   00000001800180b0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001110       $SG18910                   0000000180018110     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001120       $SG18911                   0000000180018120     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001180       $SG18913                   0000000180018180     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000011a0       $SG18914                   00000001800181a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001200       $SG18916                   0000000180018200     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001210       $SG18917                   0000000180018210     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001260       $SG18920                   0000000180018260     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000012a8       $SG18922                   00000001800182a8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000012c0       $SG18923                   00000001800182c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001320       $SG18926                   0000000180018320     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001368       $SG18928                   0000000180018368     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001380       $SG18929                   0000000180018380     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000013d8       $SG18931                   00000001800183d8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000013f0       $SG18932                   00000001800183f0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001448       $SG18934                   0000000180018448     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001460       $SG18935                   0000000180018460     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000014c0       $SG18938                   00000001800184c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001508       $SG18940                   0000000180018508     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001520       $SG18941                   0000000180018520     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001580       $SG18943                   0000000180018580     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000015a0       $SG18944                   00000001800185a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001600       $SG18946                   0000000180018600     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001610       $SG18947                   0000000180018610     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001670       $SG18949                   0000000180018670     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001680       $SG18950                   0000000180018680     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000016e0       $SG18952                   00000001800186e0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001700       $SG18953                   0000000180018700     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001760       $SG18955                   0000000180018760     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001780       $SG18956                   0000000180018780     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000017e0       $SG18958                   00000001800187e0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000017f0       $SG18959                   00000001800187f0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001848       $SG18961                   0000000180018848     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001860       $SG18962                   0000000180018860     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000018c0       $SG18965                   00000001800188c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001908       $SG18967                   0000000180018908     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001920       $SG18968                   0000000180018920     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001978       $SG20058                   0000000180018978     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001988       $SG20059                   0000000180018988     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000019a0       $SG20060                   00000001800189a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000019b0       $SG20062                   00000001800189b0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000019c0       $SG20063                   00000001800189c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000019d8       $SG20064                   00000001800189d8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000019e8       $SG20065                   00000001800189e8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000019fc       $SG20066                   00000001800189fc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a04       $SG20067                   0000000180018a04     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a10       $SG20236                   0000000180018a10     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a20       $SG20237                   0000000180018a20     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a38       $SG20238                   0000000180018a38     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a48       $SG20240                   0000000180018a48     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a58       $SG20241                   0000000180018a58     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a70       $SG20242                   0000000180018a70     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a80       $SG20243                   0000000180018a80     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a94       $SG20244                   0000000180018a94     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001a9c       $SG20245                   0000000180018a9c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001aa8       emlrtRSI                   0000000180018aa8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001ac0       b_emlrtRSI                 0000000180018ac0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001ad8       c_emlrtRSI                 0000000180018ad8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001af0       d_emlrtRSI                 0000000180018af0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001b08       e_emlrtRSI                 0000000180018b08     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001b20       f_emlrtRSI                 0000000180018b20     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001b38       g_emlrtRSI                 0000000180018b38     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001b50       h_emlrtRSI                 0000000180018b50     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001b68       i_emlrtRSI                 0000000180018b68     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001b80       j_emlrtRSI                 0000000180018b80     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001b98       k_emlrtRSI                 0000000180018b98     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001bb0       l_emlrtRSI                 0000000180018bb0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001bc8       m_emlrtRSI                 0000000180018bc8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001be0       n_emlrtRSI                 0000000180018be0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001bf8       o_emlrtRSI                 0000000180018bf8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001c10       p_emlrtRSI                 0000000180018c10     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001c28       q_emlrtRSI                 0000000180018c28     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001c40       r_emlrtRSI                 0000000180018c40     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001c58       s_emlrtRSI                 0000000180018c58     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001c70       t_emlrtRSI                 0000000180018c70     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001c88       u_emlrtRSI                 0000000180018c88     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001ca0       v_emlrtRSI                 0000000180018ca0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001cb8       w_emlrtRSI                 0000000180018cb8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001cd0       x_emlrtRSI                 0000000180018cd0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001ce8       y_emlrtRSI                 0000000180018ce8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001d00       ab_emlrtRSI                0000000180018d00     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001d18       bb_emlrtRSI                0000000180018d18     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001d30       cb_emlrtRSI                0000000180018d30     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001d48       db_emlrtRSI                0000000180018d48     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001d60       eb_emlrtRSI                0000000180018d60     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001d78       fb_emlrtRSI                0000000180018d78     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001d90       gb_emlrtRSI                0000000180018d90     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001da8       hb_emlrtRSI                0000000180018da8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001dc0       ib_emlrtRSI                0000000180018dc0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001dd8       jb_emlrtRSI                0000000180018dd8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001df0       kb_emlrtRSI                0000000180018df0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001e08       lb_emlrtRSI                0000000180018e08     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001e20       mb_emlrtRSI                0000000180018e20     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001e38       nb_emlrtRSI                0000000180018e38     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001e50       ob_emlrtRSI                0000000180018e50     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001e68       pb_emlrtRSI                0000000180018e68     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001e80       qb_emlrtRSI                0000000180018e80     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001e98       rb_emlrtRSI                0000000180018e98     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001eb0       sb_emlrtRSI                0000000180018eb0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001ec8       tb_emlrtRSI                0000000180018ec8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001ee0       emlrtMCI                   0000000180018ee0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001ef8       b_emlrtMCI                 0000000180018ef8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001f10       c_emlrtMCI                 0000000180018f10     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001f28       d_emlrtMCI                 0000000180018f28     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001f40       e_emlrtMCI                 0000000180018f40     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001f58       f_emlrtMCI                 0000000180018f58     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001f70       h_emlrtMCI                 0000000180018f70     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001f88       i_emlrtMCI                 0000000180018f88     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001fa0       j_emlrtMCI                 0000000180018fa0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001fb8       k_emlrtMCI                 0000000180018fb8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001fd0       l_emlrtMCI                 0000000180018fd0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00001fe8       m_emlrtMCI                 0000000180018fe8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002000       ub_emlrtRSI                0000000180019000     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002018       vb_emlrtRSI                0000000180019018     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002030       wb_emlrtRSI                0000000180019030     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002048       xb_emlrtRSI                0000000180019048     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002060       yb_emlrtRSI                0000000180019060     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002078       ac_emlrtRSI                0000000180019078     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002090       bc_emlrtRSI                0000000180019090     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000020a8       cc_emlrtRSI                00000001800190a8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000020c0       dc_emlrtRSI                00000001800190c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000020d8       ec_emlrtRSI                00000001800190d8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000020f0       fc_emlrtRSI                00000001800190f0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002108       $SG19191                   0000000180019108     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002120       $SG19192                   0000000180019120     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002150       ?uv@?1??mw__internal__system__init__fcn@@9@9 0000000180019150     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002b18       ?b_u@?1??mw__internal__call__setup@@9@9 0000000180019b18     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002b50       ?f_u@?1??mw__internal__call__setup@@9@9 0000000180019b50     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002b7c       ?e_u@?1??mw__internal__call__setup@@9@9 0000000180019b7c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002b88       ?d_u@?1??AWGNChannelBase_set_SNR@@9@9 0000000180019b88     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002bb8       ?b_u@?1??AWGNChannelBase_set_SNR@@9@9 0000000180019bb8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002bd0       ?f_u@?1??AWGNChannelBase_set_SNR@@9@9 0000000180019bd0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002bd8       ?f_u@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180019bd8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002c08       ?j_u@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180019c08     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002c38       ?l_u@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180019c38     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002c68       ?b_u@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180019c68     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002c80       ?e_u@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180019c80     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002c98       ?i_u@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180019c98     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002cb0       ?k_u@?1??AWGNChannelBase_set_SignalPower@@9@9 0000000180019cb0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002cc0       ?e_u@?1??validateattributes@@9@9 0000000180019cc0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002d00       ?b_u@?1??validateattributes@@9@9 0000000180019d00     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002d38       ?j_u@?1??validateattributes@@9@9 0000000180019d38     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002d70       ?k_u@?1??validateattributes@@9@9 0000000180019d70     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002da8       ?f_u@?1??validateattributes@@9@9 0000000180019da8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002dd8       ?n_u@?1??validateattributes@@9@9 0000000180019dd8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002e08       ?l_u@?1??validateattributes@@9@9 0000000180019e08     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002e10       ?b_u@?1??AWGNChannelBase_getStandardDeviation@@9@9 0000000180019e10     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002e30       ?d_u@?1??AWGNChannelBase_getStandardDeviation@@9@9 0000000180019e30     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002e38       ?b_u@?1??AWGNChannelBase_setupImpl@@9@9 0000000180019e38     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002e70       ?b_u@?1??rng@@9@9          0000000180019e70     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002e88       ?b_u@?1??mw__internal__call__reset@@9@9 0000000180019e88     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002eb8       ?d_u@?1??mw__internal__call__reset@@9@9 0000000180019eb8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002ec0       ?f_u@?1??mw__internal__call__step@@9@9 0000000180019ec0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002ef8       ?b_u@?1??mw__internal__call__step@@9@9 0000000180019ef8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002f30       ?e_u@?1??mw__internal__call__step@@9@9 0000000180019f30     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002f68       ?j_u@?1??mw__internal__call__step@@9@9 0000000180019f68     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002f94       ?i_u@?1??mw__internal__call__step@@9@9 0000000180019f94     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00002fa0       ?dv@?1??eml_rand_mt19937ar_stateful@@9@9 0000000180019fa0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000037b0       ?dv1@?1??eml_rand_mt19937ar_stateful@@9@9 000000018001a7b0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00003fc0       ?sv@?1??emlrt_marshallOut@@9@9 000000018001afc0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004010       ?sv1@?1??emlrt_marshallOut@@9@9 000000018001b010     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004018       $SG20069                   000000018001b018     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004028       $SG20070                   000000018001b028     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:0000403c       $SG20071                   000000018001b03c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004040       $SG20072                   000000018001b040     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004050       $SG20073                   000000018001b050     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004058       $SG20074                   000000018001b058     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004068       $SG20075                   000000018001b068     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004080       $SG20076                   000000018001b080     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004090       $SG20077                   000000018001b090     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000040a4       $SG20078                   000000018001b0a4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000040ac       $SG20079                   000000018001b0ac     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000040b4       $SG20121                   000000018001b0b4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000040bc       $SG20122                   000000018001b0bc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000040c4       $SG20123                   000000018001b0c4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000040cc       $SG20124                   000000018001b0cc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000040d8       $SG20125                   000000018001b0d8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000040f0       $SG20126                   000000018001b0f0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004108       $SG20127                   000000018001b108     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004120       $SG20128                   000000018001b120     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004134       $SG20129                   000000018001b134     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:0000413c       $SG20130                   000000018001b13c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004148       $SG20131                   000000018001b148     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004158       $SG20132                   000000018001b158     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004168       $SG20133                   000000018001b168     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004170       $SG20134                   000000018001b170     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004178       $SG20135                   000000018001b178     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004180       $SG20136                   000000018001b180     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004188       $SG20137                   000000018001b188     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004190       $SG20138                   000000018001b190     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004198       $SG20139                   000000018001b198     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000041a0       $SG20140                   000000018001b1a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000041a8       $SG20141                   000000018001b1a8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000041b8       $SG20142                   000000018001b1b8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000041c8       $SG20143                   000000018001b1c8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000041d8       $SG20144                   000000018001b1d8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000041e8       $SG20145                   000000018001b1e8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000041f8       $SG20146                   000000018001b1f8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004208       $SG20147                   000000018001b208     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004218       $SG20148                   000000018001b218     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004228       $SG20149                   000000018001b228     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004230       $SG20150                   000000018001b230     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004238       $SG20151                   000000018001b238     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004250       $SG20152                   000000018001b250     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004270       ?fieldNames@?1??k_emlrt_marshallIn@@9@9 000000018001b270     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000042c0       $SG20246                   000000018001b2c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000042d0       $SG20247                   000000018001b2d0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000042e0       $SG20248                   000000018001b2e0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000042f8       $SG20249                   000000018001b2f8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004310       $SG20250                   000000018001b310     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004320       $SG20251                   000000018001b320     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004330       $SG20252                   000000018001b330     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004334       $SG20253                   000000018001b334     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004338       $SG20254                   000000018001b338     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004348       $SG20255                   000000018001b348     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004358       $SG20256                   000000018001b358     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004370       $SG20257                   000000018001b370     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004388       $SG20258                   000000018001b388     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004398       $SG20259                   000000018001b398     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000043a8       $SG20260                   000000018001b3a8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000043c0       $SG20261                   000000018001b3c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000043d4       $SG20262                   000000018001b3d4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000043dc       $SG20263                   000000018001b3dc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000043e4       $SG20264                   000000018001b3e4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000043ec       $SG20265                   000000018001b3ec     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000043f8       ?fieldNames@?1??m_emlrt_marshallIn@@9@9 000000018001b3f8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004400       $SG20286                   000000018001b400     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004404       $SG20287                   000000018001b404     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004408       $SG20313                   000000018001b408     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004410       $SG20321                   000000018001b410     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:0000441c       $SG20330                   000000018001b41c     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004428       $SG20338                   000000018001b428     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004430       $SG20349                   000000018001b430     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004438       $SG20359                   000000018001b438     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004440       $SG20375                   000000018001b440     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004448       $SG20391                   000000018001b448     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004450       $SG20402                   000000018001b450     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004458       $SG20418                   000000018001b458     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004460       $SG20429                   000000018001b460     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004470       ?dv@?1??eml_rand_shr3cong@@9@9 000000018001b470     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004678       ?c_u@?1??b_genrandu@@9@9   000000018001b678     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000046a0       $SG20650                   000000018001b6a0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000046b0       $SG20651                   000000018001b6b0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000046c0       $SG20662                   000000018001b6c0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000046d0       $SG20664                   000000018001b6d0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:000046e8       $SG20665                   000000018001b6e8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004700       $SG20666                   000000018001b700     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00004718       $SG17744                   000000018001b718     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004748       $SG17748                   000000018001b748     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004788       $SG17753                   000000018001b788     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000047c0       $SG17758                   000000018001b7c0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000047f8       $SG17762                   000000018001b7f8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004830       $SG17799                   000000018001b830     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004838       $SG17801                   000000018001b838     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004840       $SG17803                   000000018001b840     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:0000484c       $SG17805                   000000018001b84c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004858       $SG17807                   000000018001b858     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004860       $SG17808                   000000018001b860     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004868       $SG17809                   000000018001b868     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004870       $SG17810                   000000018001b870     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:0000487c       $SG17811                   000000018001b87c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004888       $SG17812                   000000018001b888     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004890       $SG17848                   000000018001b890     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000048c0       $SG17859                   000000018001b8c0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000048f0       $SG17873                   000000018001b8f0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004908       $SG17887                   000000018001b908     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004920       $SG17901                   000000018001b920     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004930       $SG17903                   000000018001b930     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004940       $SG17905                   000000018001b940     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004950       $SG17907                   000000018001b950     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004960       $SG17909                   000000018001b960     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004978       $SG17911                   000000018001b978     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004990       $SG17922                   000000018001b990     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000049b8       _sfcnName                  000000018001b9b8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000049f0       $SG17937                   000000018001b9f0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004a70       $SG17941                   000000018001ba70     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004ae8       $SG18246                   000000018001bae8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004b08       $SG18247                   000000018001bb08     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004b28       $SG18259                   000000018001bb28     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004b38       $SG18395                   000000018001bb38     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004b78       $SG18396                   000000018001bb78     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004b88       $SG18397                   000000018001bb88     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004b90       $SG18401                   000000018001bb90     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004bd8       $SG18402                   000000018001bbd8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004be8       $SG18403                   000000018001bbe8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004bf0       $SG18404                   000000018001bbf0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004c48       $SG18405                   000000018001bc48     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004c58       $SG18406                   000000018001bc58     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004c60       $SG18426                   000000018001bc60     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004ca0       $SG18427                   000000018001bca0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004cb0       $SG18428                   000000018001bcb0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004cc0       $SG18432                   000000018001bcc0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004d08       $SG18433                   000000018001bd08     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004d18       $SG18434                   000000018001bd18     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004d20       $SG18435                   000000018001bd20     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004d78       $SG18436                   000000018001bd78     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004d88       $SG18437                   000000018001bd88     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004d90       $SG18456                   000000018001bd90     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004de0       $SG18457                   000000018001bde0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004df0       $SG18458                   000000018001bdf0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004e00       $SG18467                   000000018001be00     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004e60       $SG18468                   000000018001be60     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004e68       $SG18469                   000000018001be68     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004e70       $SG18478                   000000018001be70     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004ed0       $SG18479                   000000018001bed0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004ed8       $SG18480                   000000018001bed8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004ee0       $SG18786                   000000018001bee0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004f60       $SG18789                   000000018001bf60     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00004fe0       $SG18794                   000000018001bfe0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005060       $SG18802                   000000018001c060     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000050d0       $SG19075                   000000018001c0d0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005150       $SG19080                   000000018001c150     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000051c8       $SG19404                   000000018001c1c8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000051e0       $SG19417                   000000018001c1e0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005258       $SG19420                   000000018001c258     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:0000525c       $SG19472                   000000018001c25c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005264       $SG19473                   000000018001c264     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:0000526c       $SG19474                   000000018001c26c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005280       $SG19475                   000000018001c280     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005300       $SG19477                   000000018001c300     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:0000537c       $SG19480                   000000018001c37c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005384       $SG19483                   000000018001c384     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:0000538c       $SG19486                   000000018001c38c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000053a0       $SG19487                   000000018001c3a0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005420       $SG19488                   000000018001c420     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005430       $SG19490                   000000018001c430     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:0000543c       $SG19492                   000000018001c43c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005444       $SG19494                   000000018001c444     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005450       $SG19496                   000000018001c450     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:0000545c       $SG19498                   000000018001c45c     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005460       $SG19501                   000000018001c460     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005548       $SG19611                   000000018001c548     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005578       $SG19612                   000000018001c578     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005588       $SG19613                   000000018001c588     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005590       $SG19615                   000000018001c590     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000055c8       $SG19616                   000000018001c5c8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000055d8       $SG19617                   000000018001c5d8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000055e0       $SG19620                   000000018001c5e0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005618       $SG19621                   000000018001c618     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005628       $SG19622                   000000018001c628     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005630       $SG19624                   000000018001c630     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005668       $SG19625                   000000018001c668     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005678       $SG19626                   000000018001c678     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005680       $SG19628                   000000018001c680     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000056b8       $SG19629                   000000018001c6b8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000056c8       $SG19630                   000000018001c6c8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000056d0       $SG19633                   000000018001c6d0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000056f0       $SG19635                   000000018001c6f0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005708       $SG19636                   000000018001c708     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005740       $SG19637                   000000018001c740     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005750       $SG19638                   000000018001c750     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005758       $SG19769                   000000018001c758     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005780       $SG19770                   000000018001c780     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005810       $SG19776                   000000018001c810     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005830       $SG19777                   000000018001c830     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000058c0       $SG19783                   000000018001c8c0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000058e0       $SG19784                   000000018001c8e0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005970       $SG19790                   000000018001c970     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005990       $SG19791                   000000018001c990     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005a20       $SG19797                   000000018001ca20     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005a40       $SG19798                   000000018001ca40     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005ad0       $SG19802                   000000018001cad0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005af0       $SG19803                   000000018001caf0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005b80       $SG19807                   000000018001cb80     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005bb0       $SG19808                   000000018001cbb0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005c40       $SG19812                   000000018001cc40     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005c70       $SG19813                   000000018001cc70     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005d00       $SG19817                   000000018001cd00     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005d20       $SG19818                   000000018001cd20     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005db0       $SG19822                   000000018001cdb0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005dd0       $SG19823                   000000018001cdd0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005e60       $SG19827                   000000018001ce60     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005e80       $SG19828                   000000018001ce80     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005f10       $SG19832                   000000018001cf10     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005f30       $SG19833                   000000018001cf30     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005fc0       $SG19837                   000000018001cfc0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00005fe0       $SG19838                   000000018001cfe0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006070       $SG19842                   000000018001d070     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006090       $SG19843                   000000018001d090     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006120       $SG19847                   000000018001d120     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006140       $SG19848                   000000018001d140     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000061d0       $SG19852                   000000018001d1d0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000061f0       $SG19853                   000000018001d1f0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006280       $SG19857                   000000018001d280     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000062a0       $SG19858                   000000018001d2a0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006330       $SG19863                   000000018001d330     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006350       $SG19864                   000000018001d350     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000063e0       $SG19869                   000000018001d3e0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006400       $SG19870                   000000018001d400     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006490       $SG19874                   000000018001d490     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000064a0       $SG19875                   000000018001d4a0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006530       $SG19879                   000000018001d530     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006550       $SG19880                   000000018001d550     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000065e0       $SG19888                   000000018001d5e0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000065f0       $SG19889                   000000018001d5f0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006680       $SG19893                   000000018001d680     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006700       $SG19895                   000000018001d700     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006780       $SG19899                   000000018001d780     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006800       $SG19922                   000000018001d800     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006918       $SG19930                   000000018001d918     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006928       $SG19937                   000000018001d928     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006938       $SG19945                   000000018001d938     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006948       $SG19952                   000000018001d948     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006958       $SG19960                   000000018001d958     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006968       $SG19967                   000000018001d968     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006978       $SG19973                   000000018001d978     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006998       $SG19983                   000000018001d998     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000069c8       $SG19984                   000000018001d9c8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000069d0       $SG19985                   000000018001d9d0     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:000069d8       $SG19995                   000000018001d9d8     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006a10       $SG19996                   000000018001da10     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006a18       $SG19997                   000000018001da18     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006ac0       $SG18781                   000000018001dac0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ac1       $SG18782                   000000018001dac1     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ac2       $SG18784                   000000018001dac2     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ac3       $SG18785                   000000018001dac3     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ac4       $SG18787                   000000018001dac4     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ac5       $SG18788                   000000018001dac5     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ac6       $SG18790                   000000018001dac6     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ac7       $SG18791                   000000018001dac7     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ac8       $SG18841                   000000018001dac8     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ac9       $SG18842                   000000018001dac9     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006aca       $SG18844                   000000018001daca     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006acb       $SG18845                   000000018001dacb     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006acc       $SG18847                   000000018001dacc     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006acd       $SG18848                   000000018001dacd     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ace       $SG18850                   000000018001dace     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006acf       $SG18851                   000000018001dacf     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ad0       $SG20652                   000000018001dad0     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ad1       $SG20653                   000000018001dad1     m_umDujtUCId2BRhH0lXm9OG.obj
+ 0003:00006ad4       $SG19468                   000000018001dad4     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006ad6       ?warningGuard@?1??ssGetRootSS@@9@9 000000018001dad6     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006ad7       ?warningGuard@?1??ssGetParentSS@@9@9 000000018001dad7     Caravateanu_LAB8_task2_cgxe_registry.obj
+ 0003:00006ae0       GS_ExceptionRecord         000000018001dae0     MSVCRT:gs_report.obj
+ 0003:00006b80       GS_ContextRecord           000000018001db80     MSVCRT:gs_report.obj
+ 0003:00007050       ?__proc_attached@@3HA      000000018001e050     MSVCRT:dll_dllmain.obj
+ 0003:00007090       ?is_initialized_as_dll@@3_NA 000000018001e090     MSVCRT:utility.obj
+ 0003:00007091       ?module_local_atexit_table_initialized@@3_NA 000000018001e091     MSVCRT:utility.obj
+ 0003:00007098       ?module_local_atexit_table@@3U_onexit_table_t@@A 000000018001e098     MSVCRT:utility.obj
+ 0003:000070b0       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 000000018001e0b0     MSVCRT:utility.obj
