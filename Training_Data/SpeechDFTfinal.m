@@ -4,33 +4,52 @@ dataFolder = fullfile(fileparts(mfilename('fullpath')), 'Clean_Inputs');
 
 folders = ["Open #1", "Close #2", "Pinch #3", "Point #4", ...
            "Grab #5", "Soft #6", "Gentle #7", "Medium #8", ...
-           "Hard #9", "Balloon #10"];
+           "Hard #9", "Balloon #10", "Noise"];
 
+commandFolders = folders(1:10);
+numClasses = numel(folders);
+
+% Noise had a different naming convention
+%{
+noiseFolder = fullfile(dataFolder, "Noise");
+noiseNames = ["OMch01","OMch02","OMch03","OMch04", ...
+              "OMch05","OMch06","OMch07","OMch08", ...
+              "SCch01","SCch02","SCch03","SCch04", ...
+              "SCch05","SCch06","SCch07"];
+
+noise = struct();
+
+for k = 1:numel(noiseNames)
+    name = noiseNames(k);
+    filepath = fullfile(noiseFolder, name + ".mat");
+
+    if ~isfile(filepath)
+        error("Noise file not found: %s", filepath);
+    end
+
+    S = load(filepath);
+    if ~isfield(S, name)
+        error("Variable '%s' not found inside %s", name, filepath);
+    end
+
+    noise.(name) = S.(name);
+end
+%}
+
+% audio parameters
 fs = 48000;
 Nf = 2048;
-numClasses = numel(folders);
 
 TP = [];  % Training pattern features
 T  = [];  % One-hot target labels
 
-TT=[]; % test pattern features
-TL=[]; % test target vectors (desired)
+TT = []; % test pattern features
+TL = []; % test target vectors (desired)
 
 rng(1); % SEED
 
-for folderNum = 1:numClasses
-    label = 0.1 * ones(1, numClasses);
-    label(folderNum) = 0.9;
-
+for folderNum = 1:numel(commandFolders)
     for prefix = ["KC", "KK", "AA"]
-        % Splitting training and testing samples randomly
-        if prefix == "AA" && folderNum > 5 % Temp since Tony only has first 5 commands
-            continue
-        end
-        
-        clipOrder = randperm(5);
-        trainClips = clipOrder(1:4);
-        testClips  = clipOrder(5);
 
         for fileNum = 1:5
             variableName = sprintf('%s_%d_%d', prefix, folderNum, fileNum);
@@ -60,24 +79,26 @@ for folderNum = 1:numClasses
 
             %% Labeling
             % assigining between training and testing
-            if ismember(fileNum, trainClips)
-                nExamples = 25;
-                isTraining = true;
-            else
-                nExamples = 10;
-                isTraining = false;
-            end
 
-            maxStart = floor(Nf / 10);
-            starts = randi(maxStart, 1, nExamples);
-            
-            for i = 1:nExamples
-                Ak = abs(speechPMFCC(x(starts(i):end), Nf, fs));
+            maxStart = numel(x) - Nf + 1;
+            label = 0.1 * ones(1, numClasses);
+            label(folderNum) = 0.9;
 
-                if isTraining
+            if (prefix == "KC"|| prefix == "AA")
+                starts = randi(maxStart, 1, 25);
+
+                for i = 1:numel(starts)
+                    segment = x(starts(i):starts(i) + Nf - 1);
+                    Ak = abs(speechPMFCC(segment, Nf, fs));
                     TP = [TP; Ak(:)'];
                     T = [T; label];
-                else
+                end
+            else
+                starts = randi(maxStart, 1, 10);
+
+                for i = 1:numel(starts)
+                    segment = x(starts(i):starts(i) + Nf - 1);
+                    Ak = abs(speechPMFCC(segment, Nf, fs));
                     TT = [TT; Ak(:)'];
                     TL = [TL; label];
                 end
@@ -85,11 +106,93 @@ for folderNum = 1:numClasses
         end
     end
 end
+%% Noise
+%{
+noiseTrainingSignals = {noise.OMch03,noise.OMch04,noise.OMch05,noise.OMch06,...
+    noise.OMch07,noise.OMch08,noise.SCch04,noise.SCch05,noise.SCch06,noise.SCch07};
 
+noiseTestingSignals  = {noise.OMch01,noise.OMch02,noise.SCch01,noise.SCch02,noise.SCch03};
+
+noiseLabel = 0.1 * ones(1, numClasses);
+noiseLabel(11) = 0.9;
+
+for k = 1:numel(noiseTrainingSignals)
+    x = noiseTrainingSignals{k}(:);
+    x = x - mean(x);
+    peak = max(abs(x));
+    if peak > 0
+        x = x / peak;
+    end
+
+    maxStart = numel(x) - Nf + 1;
+    if maxStart < 1
+        warning('Training noise recording %d is too short.', k);
+        continue
+    end
+
+    starts = randi(maxStart, 1, 25);
+    for i = 1:numel(starts)
+        segment = x(starts(i):starts(i)+Nf-1);
+        Ak = abs(speechPMFCC(segment, Nf, fs));
+        TP = [TP; Ak(:)'];
+        T = [T; noiseLabel];
+    end
+end
+
+for k = 1:numel(noiseTestingSignals)
+    x = noiseTestingSignals{k}(:);
+    x = x - mean(x);
+    peak = max(abs(x));
+    if peak > 0
+        x = x / peak;
+    end
+
+    maxStart = numel(x) - Nf + 1;
+    if maxStart < 1
+        warning('Testing noise recording %d is too short.', k);
+        continue
+    end
+
+    starts = randi(maxStart, 1, 10);
+    for i = 1:numel(starts)
+        segment = x(starts(i):starts(i)+Nf-1);
+        Ak = abs(speechPMFCC(segment, Nf, fs));
+        TT = [TT; Ak(:)'];
+        TL = [TL; noiseLabel];
+    end
+end
+%}
+
+%% plot the data 
+figure;
+plot(KC2_1);
+title('Raw Signal: KC2_1');
+
+figure;
+plot(KK8_2);
+title('Raw Signal: KK8_2');
+
+%% Compute and automatically plot the MFCCs
+figure;
+mfcc(KC2_1, fs);
+title('MFCC: KC2_1');
+
+figure;
+mfcc(KK8_2, fs);
+title('MFCC: KK8_2');
+
+%% Saving Labels and Training/Testing Sets
+ns=5; % # of samples
+np=2; % # of people
 TP=TP';TT=TT';T=T';TL=TL';
-TD=[0*ones(1,25) 1*ones(1,25) 2*ones(1,25) 3*ones(1,25) 4*ones(1,25) 5*ones(1,25) 6*ones(1,25) 7*ones(1,25) 8*ones(1,25) 9*ones(1,25)];
+TD=[0*ones(1,ns*np*25) 1*ones(1,ns*np*25) 2*ones(1,ns*np*25) 3*ones(1,ns*np*25) ...
+    4*ones(1,ns*np*25) 5*ones(1,ns*np*25) 6*ones(1,ns*np*25) 7*ones(1,ns*np*25) ...
+    8*ones(1,ns*np*25) 9*ones(1,ns*np*25) 10*ones(1,ns*np*25)];
 TD=TD';
-TLD=[0*ones(1,10) 1*ones(1,10) 2*ones(1,10) 3*ones(1,10) 4*ones(1,10) 5*ones(1,10) 6*ones(1,10) 7*ones(1,10) 8*ones(1,10) 9*ones(1,10)];
+np=1; % # of people
+TLD=[0*ones(1,ns*np*10) 1*ones(1,ns*np*10) 2*ones(1,ns*np*10) 3*ones(1,ns*np*10) ...
+     4*ones(1,ns*np*10) 5*ones(1,ns*np*10) 6*ones(1,ns*np*10) 7*ones(1,ns*np*10) ...
+     8*ones(1,ns*np*10) 9*ones(1,ns*np*10) 10*ones(1,ns*np*10)];
 TLD=TLD';
 save('../Train_Model/TP.mat');
 save('../Train_Model/TT.mat');

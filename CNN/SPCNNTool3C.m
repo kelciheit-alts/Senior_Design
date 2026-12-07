@@ -7,12 +7,20 @@ load('../Train_Model/TT.mat'); %test samples
 load('../Train_Model/T.mat'); % labels for training samples
 load('../Train_Model/TL.mat'); %labels for test samples
 
+ns=5; % # of samples
+np=2; % # of people
+
 train_x=TP;
 test_x=TT;
 %train_y =T;
-train_y=categorical([0*ones(1,25) ones(1,25) 2*ones(1,25) 3*ones(1,25) 4*ones(1,25)]);
+train_y=categorical([0*ones(1,ns*np*25) 1*ones(1,ns*np*25) 2*ones(1,ns*np*25) ...
+    3*ones(1,ns*np*25) 4*ones(1,ns*np*25) 5*ones(1,ns*np*25) 6*ones(1,ns*np*25) ...
+    7*ones(1,ns*np*25) 8*ones(1,ns*np*25) 9*ones(1,ns*np*25)]);
 %test_y=TL;
-test_y=categorical([0*ones(1,10) ones(1,10) 2*ones(1,10) 3*ones(1,10) 4*ones(1,10)]);
+np=1; % # of people
+test_y=categorical([0*ones(1,ns*np*10) 1*ones(1,ns*np*10) 2*ones(1,ns*np*10) ...
+    3*ones(1,ns*np*10) 4*ones(1,ns*np*10) 5*ones(1,ns*np*10) 6*ones(1,ns*np*10) ...
+    7*ones(1,ns*np*10) 8*ones(1,ns*np*10) 9*ones(1,ns*np*10)]);
 layers = [sequenceInputLayer(25)
      convolution1dLayer(3, 16, 'Padding', 'same')
      tanhLayer
@@ -24,12 +32,12 @@ layers = [sequenceInputLayer(25)
     tanhLayer
     fullyConnectedLayer(80)
     sigmoidLayer
-    fullyConnectedLayer(5)
+    fullyConnectedLayer(10)
     softmaxLayer
     classificationLayer];
 
 options = trainingOptions('adam',...
-    'MaxEpochs',200,...
+    'MaxEpochs',6000,...
     'MiniBatchSize',50,...
     'Plots','training-progress');
 convnet = trainNetwork(train_x,train_y,layers,options);
@@ -48,30 +56,50 @@ pause
 flag = 1;
 while (flag == 1)
     disp('load data=');
-    xx=input("0 (end),1,2,3,4,5=>");
+    xx=input("0 (end),1,2,3,4,5,6,7,8,9,10=>");
     if xx == 0
         flag = 0;
         break;
     end
     if xx ==1
-       load('../Training_Data/Clean_Inputs/KK_0.mat')
+       load('../Training_Data/Clean_Inputs/.mat_old/KK_0.mat')
        x=KK_0;
     end
     if xx==2
-       load('../Training_Data/Clean_Inputs/KK_1.mat')
+       load('../Training_Data/Clean_Inputs/.mat_old/KK_1.mat')
        x=KK_1;
     end
     if xx ==3
-       load('../Training_Data/Clean_Inputs/KK_2.mat')
+       load('../Training_Data/Clean_Inputs/.mat_old/KK_2.mat')
        x=KK_2;
     end
     if xx == 4
-       load('../Training_Data/Clean_Inputs/KK_3.mat')
+       load('../Training_Data/Clean_Inputs/.mat_old/KK_3.mat')
        x=KK_3;
     end
     if xx == 5
-       load('../Training_Data/Clean_Inputs/KK_4.mat')
+       load('../Training_Data/Clean_Inputs/.mat_old/KK_4.mat')
        x=KK_4;
+    end
+    if xx == 6
+       load('../Training_Data/Clean_Inputs/Soft #6/KC_6_1.mat')
+       x=KC_6_1;
+    end
+    if xx == 7
+       load('../Training_Data/Clean_Inputs/Gentle #7/AA_7_4.mat')
+       x=AA_7_4;
+    end
+    if xx == 8
+       load('../Training_Data/Clean_Inputs/Medium #8/KK_8_4.mat')
+       x=KK_8_4;
+    end
+    if xx == 9
+       load('../Training_Data/Clean_Inputs/Hard #9/KC_9_1.mat')
+       x=KC_9_1;
+    end
+    if xx == 10
+       load('../Training_Data/Clean_Inputs/Balloon #10/KK_10_2.mat')
+       x=KK_10_2;
     end
     
     Nf=2048;
@@ -95,6 +123,16 @@ while (flag == 1)
         sound(KK_3/max(abs(KK_3)),fs);
     elseif class == 5
         sound(KK_4/max(abs(KK_4)),fs);
+    elseif class == 6
+        sound(KC_6_1/max(abs(KC_6_1)),fs);
+    elseif class == 7
+        sound(AA_7_4/max(abs(AA_7_4)),fs);
+    elseif class == 8
+        sound(KK_8_4/max(abs(KK_8_4)),fs);
+    elseif class == 9
+        sound(KC_9_1/max(abs(KC_9_1)),fs);
+    elseif class == 10
+        sound(KK_10_2/max(abs(KK_10_2)),fs);
     end  
 end
 

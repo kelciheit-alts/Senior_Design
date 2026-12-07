@@ -1,13 +1,13 @@
 clear; clear s; clc; close all;
 
 %% Initialization
-load('Train_Model\trainedCNN.mat')
+load('..\..\Train_Model\trainedCNN.mat')
 
 ANN = 0; CNN = 1; % manually selects which model is chosen above
 
-s = serialport('COM3',9600); % create serial communication object
-pause(2);
-cleanup = onCleanup (@() clear('s')); % cleanup connection
+%s = serialport('COM3',9600); % create serial communication object
+%pause(2);
+%cleanup = onCleanup (@() clear('s')); % cleanup connection
 
 % STFT parameters
 frameDuration = 0.064;     % 64 ms
@@ -399,28 +399,43 @@ while true
     
     if cls == 1
         fprintf('open\n');
-        %sound(KK_0/max(abs(KK_0)),fs);
-        write(s, '1', "char");
+        %write(s, '1', "char");
         pause(2);
     elseif cls == 2
         fprintf('close\n');
-        %sound(KK_1/max(abs(KK_1)),fs);
-        write(s, '2', "char");
+        %write(s, '2', "char");
         pause(2);
     elseif cls == 3
         fprintf('pinch\n');
-        %sound(KK_2/max(abs(KK_2)),fs);
-        write(s, '3', "char");
+        %write(s, '3', "char");
         pause(2);
     elseif cls == 4
         fprintf('grab -> open\n');
-        %sound(KK_3/max(abs(KK_3)),fs);
-        write(s, '1', "char"); % fix very temp until open is retrained
+        %write(s, '4', "char"); % fix very temp until open is retrained
         pause(2);
     elseif cls == 5
         fprintf('point\n');
-        %sound(KK_4/max(abs(KK_4)),fs);
-        write(s, '5', "char");
+        %write(s, '5', "char");
+        pause(2);
+    elseif cls == 6
+        fprintf('soft\n');
+        %write(s, '5', "char");
+        pause(2);
+    elseif cls == 7
+        fprintf('gentle\n');
+        %write(s, '5', "char");
+        pause(2);
+    elseif cls == 8
+        fprintf('medium\n');
+        %write(s, '5', "char");
+        pause(2);
+    elseif cls == 9
+        fprintf('hard\n');
+        %write(s, '5', "char");
+        pause(2);
+    elseif cls == 10
+        fprintf('balloon\n');
+        %write(s, '5', "char");
         pause(2);
     end
 end
