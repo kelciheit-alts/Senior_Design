@@ -121,13 +121,18 @@ void loop() {
         //servoval5 = 180;
         //servoval6 = 180;
         flag = true;
+
+        error = 0;
+        prev_error = 0;
+        integral = 0;
+        derivative =0;
         break;
       case 3: // Pinch
         Serial.println("\nCase 3.");
         Serial.print("\r");
-        servoval2 = 180;
-        servoval3 = 0;
-        servoval4 = 0;
+        servoval2 = 20;
+        servoval3 = 20;
+        servoval4 = 180;
         servoval5 = 0;
         servoval6 = 0;
         flag = false;
@@ -135,21 +140,26 @@ void loop() {
       case 4: // Grab
         Serial.println("\nCase 4.");
         Serial.print("\r");
-        servoval2 = 0;
-        servoval3 = 180;
-        servoval4 = 0;
-        servoval5 = 0;
-        servoval6 = 0;
+        //servoval2 = 0;
+        //servoval3 = 0;
+        //servoval4 = 0;
+        //servoval5 = 180;
+        //servoval6 = 180;
         flag = true;
+
+        error = 0;
+        prev_error = 0;
+        integral = 0;
+        derivative =0;
         break;
       case 5: // Point
         Serial.println("\nCase 5.");
         Serial.print("\r");
-        servoval2 = 0;
-        servoval3 = 0;
-        servoval4 = 180;
-        servoval5 = 180;
-        servoval6 = 180;
+        servoval2 = 20;
+        servoval3 = 180;
+        servoval4 = 20;
+        servoval5 = 160;
+        servoval6 = 160;
         flag = false;
         break;
       case 6: // Soft
